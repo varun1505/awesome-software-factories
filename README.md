@@ -43,6 +43,7 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [addyosmani/factory](https://github.com/addyosmani/factory) - Installs a factory operating model into a GitHub repo: issues become a work queue, scheduled agents triage, implement, test, review, and open draft PRs. `Backends: Claude Code, Codex`
 - [Agentic Orchestrator](https://github.com/doordash-oss/agentic-orchestrator) - DoorDash's deterministic harness that turns a feature description into a reviewed pull request through gated phases (research, design, plan, implement, review, publish), with concurrent workflows supervised from one desktop workspace. `Backends: Claude Code, Codex, OpenCode`
 - [AI Software Factory](https://github.com/coleam00/ai-software-factory) - GitHub issues in, merged PRs out, with verification gates so nobody has to read the diff. By Cole Medin. `Backends: Claude Code`
+- [AI Software Factory (piomin)](https://github.com/piomin/ai-software-factory) - Turns GitHub issues and PR comments into pull requests, running OpenCode agents through Tekton pipelines on Kubernetes/OpenShift, with an in-cluster vLLM model and a build-test-verify gate before a human approves. `Backends: OpenCode`
 - [Andon](https://github.com/mitaku/andon) - One-person software factory: AI coding agents take tasks from a ledger through review to merge, and call you in only for the decisions only you can make.
 - [Anneal](https://github.com/mosonlab/anneal) - Chains of coding agents plan, review, implement, and merge a spec unattended on your own machine, with two independent reviewers before anything merges. `Backends: Claude Code, Codex, Pi`
 - [Atelier](https://github.com/duanecilliers/atelier) - A Python engine runs agents in bounded phases while a Next.js cockpit observes and controls them, with a SQLite trace as the source of truth.
@@ -66,7 +67,7 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [Finn-loop](https://github.com/finna/Finn-loop) - Three Claude Code skills, spec, build, review, and humans merge. `Backends: Claude Code`
 - [Fluent](https://github.com/mrinalwadhwa/fluent) - Turns vision docs, bug reports, and production logs into working software and improves its own process as it goes.
 - [Foreman](https://github.com/VisionForge-OU/foreman) - TUI that supervises headless Claude Code agents through a gated delivery pipeline. `Backends: Claude Code`
-- [Forge](https://github.com/LucasDuys/forge) - Brainstorm-to-commit pipeline for Claude Code: a one-line idea becomes a tested, reviewed, committed branch. `Backends: Claude Code`
+- [Forge](https://github.com/LucasDuys/forge) - Brainstorm-to-commit pipeline for Claude Code: a one-line idea becomes a tested, reviewed, committed branch. `Backends: Claude Code` `⚠️ unmaintained`
 - [Forgeo](https://github.com/lucaGazzola/forgeo) - Scheduled factory that keeps the backlog as a plain JSON file, runs an agent on each task, and commits straight to main. No branches, no PRs. `Backends: Claude Code, Codex, OpenCode`
 - [Foundry](https://github.com/bifrost5/foundry) - Persistent control plane that resumes agent work across multi-day projects without losing context.
 - [Fusion](https://github.com/Runfusion/Fusion) - "Your software factory." Multi-node orchestrator with a kanban board, plan-review-execute gates, per-task worktrees, and hierarchical missions.
@@ -80,7 +81,6 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [Helmor](https://github.com/dohooo/helmor) - Local-first workbench that runs agents through plan, run, review, test, merge, and ship, each agent in its own worktree. `Backends: Claude Code, Codex, and others`
 - [Human](https://github.com/gethuman-sh/human) - Pipes tickets, docs, designs, and analytics into one pipeline with Claude driving and a human reviewing before ship. `Backends: Claude Code`
 - [Inkwell](https://github.com/disler/inkwell-agent-sandboxes-and-software-factory) - The Super Simple Software Factory running on throwaway sandboxed VMs.
-- [Kapso](https://github.com/Leeroo-AI/kapso) - Self-improving factory built for measurable objectives, with published results on MLE-Bench and ALE-Bench.
 - [loki-mode](https://github.com/asklokesh/loki-mode) - PRD to deployed product: 41 agents in 8 swarms, nine quality gates, and blind three-reviewer review. Source-available under BUSL.
 - [LoopForge](https://github.com/Tencent/LoopForge) - Self-hosted workflow engine where a chat bot or a saved SOP runs agent, script, and human-approval steps in order, each in its own sandbox, with failed steps sent back for rework. `Backends: CodeBuddy, Codex, Claude Code, OpenCode, Cursor CLI, Antigravity, Kimi Code, Pi, DeepSeek Harness, ZCode`
 - [Machinist](https://github.com/owainlewis/machinist) - Worker-fleet infrastructure that pulls tasks from ticket queues into isolated workspaces. Accepts any executable that reads a prompt from stdin. `Backends: Codex, Claude Code, any CLI`
@@ -132,13 +132,13 @@ Tools that watch an issue tracker or event stream and dispatch agents to open pu
 - [Contrabass](https://github.com/junhoyeo/contrabass) - Go reimplementation of the Symphony pattern. Pulls from Linear, GitHub Issues, or a local board into isolated worktrees.
 - [Cyrus](https://github.com/cyrusagents/cyrus) - Background agent that watches issues assigned to it in Linear, GitHub, GitLab, or Slack and works each in its own worktree.
 - [DevIntern](https://github.com/getdevintern/devintern) - Self-hosted worker that routes ready tickets from Jira, Linear, GitHub Issues and other trackers to the right repository across many repos, opens PRs from isolated worktrees after an optional self-review pass, follows up on review comments and merge conflicts, and runs cron automations and Sentry bugfixes. `Backends: Claude Code, Codex, Cursor, OpenCode` `💰`
-- [factory-agent](https://github.com/BayramAnnakov/factory-agent) - Linear issue to Claude Managed Agents to GitHub PR. About one dollar and three minutes per feature. `Backends: Claude Managed Agents`
+- [factory-agent](https://github.com/BayramAnnakov/factory-agent) - Linear issue to Claude Managed Agents to GitHub PR. About one dollar and three minutes per feature. `Backends: Claude Managed Agents` `⚠️ unmaintained`
 - [GitHub Agentic Workflows (gh-aw)](https://github.com/github/gh-aw) - GitHub's own tool. Markdown plus YAML agentic workflows compile to locked-down GitHub Actions with sandboxed agents and validated "safe outputs."
 - [groundcrew](https://github.com/ClipboardHealth/groundcrew) - Dispatches a task backlog to local agents, one sandboxed worktree per task.
 - [harness-kanban](https://github.com/Orenoid/harness-kanban) - Cloud kanban for fully containerized agents running around the clock on assigned issues.
 - [Hatice](https://github.com/mksglu/hatice) - Polls Linear, GitHub Issues, or GitLab and dispatches Claude Code agents into isolated workspaces with retries, reconciliation, and a live dashboard. `Backends: Claude Code`
 - [HiveDispatch](https://github.com/thomasmeadows/HiveDispatch) - Worker that claims Jira or GitHub Issues tickets, runs a coding agent in an isolated worktree, and opens a pull request that reports back to the ticket; never merges on its own. `Backends: Claude Code, Codex, Grok Build, Antigravity CLI, OpenClaw, DeepCode`
-- [issue-to-pr-agent](https://github.com/alvarocanoo/issue-to-pr-agent) - Planner, executor, verifier loop on the Claude Agent SDK in a Docker sandbox, with SWE-bench Lite traces. `Backends: Claude Agent SDK`
+- [issue-to-pr-agent](https://github.com/alvarocanoo/issue-to-pr-agent) - Planner, executor, verifier loop on the Claude Agent SDK in a Docker sandbox, with SWE-bench Lite traces. `Backends: Claude Agent SDK` `⚠️ unmaintained`
 - [Kiro Crew](https://github.com/kirodotdev/KiroCrew) - AWS's persistent workspace that drives the Kiro CLI across concurrent sessions with checkpoint resume, spawned subagents, and cron or webhook jobs behind approval gates. `Backends: Kiro`
 - [MindFlock](https://github.com/MindFlock/MindFlock) - A ticket assigned in Jira, Linear, GitHub Issues, Shortcut, or Asana becomes an already-running agent session in its own worktree. You review the diff and merge.
 - [Mission Control](https://github.com/builderz-labs/mission-control) - Self-hosted control plane that dispatches tasks to agent runtimes, with run review and spend tracking. `Backends: OpenClaw, Claude Code, Codex, and others`
@@ -197,7 +197,7 @@ The "Ralph Wiggum" pattern: feed an agent the same prompt in a loop, with tests 
 - [ralph-loop-agent](https://github.com/vercel-labs/ralph-loop-agent) - Vercel Labs' Ralph loop built on the AI SDK.
 - [ralph-loop-quickstart](https://github.com/coleam00/ralph-loop-quickstart) - Starter kit that runs Claude Code in a bash Ralph loop, building a proof of concept one task at a time and verifying each with a browser tool before committing. `Backends: Claude Code` `⚠️ unmaintained`
 - [ralph-orchestrator](https://github.com/mikeyobrien/ralph-orchestrator) - Ralph with a "hat system" of personas, back-pressure gates for tests, lint, and typecheck, and Telegram check-ins. `Backends: Claude Code, Codex, Gemini CLI, Kiro, OpenCode, Copilot CLI, Amp`
-- [ralph-starter](https://github.com/rubenmarcus/ralph-starter) - Bootstraps a Ralph loop from Figma, Linear, Notion, or GitHub specs, with cost tracking.
+- [ralph-starter](https://github.com/multivmlabs/ralph-starter) - Bootstraps a Ralph loop from Figma, Linear, Notion, or GitHub specs, with cost tracking.
 - [ralph-tui](https://github.com/subsy/ralph-tui) - TUI that drives an agent through a task list with exit detection, connected to task trackers, with interactive PRD creation.
 - [ralph-wiggum (fstandhartinger)](https://github.com/fstandhartinger/ralph-wiggum) - Spec-driven Ralph loop that repeats a task until its acceptance criteria verify, committing only on success. `Backends: Claude Code, Codex, Gemini, Copilot` `⚠️ unmaintained`
 - [ralph-wiggum-cursor](https://github.com/agrimsingh/ralph-wiggum-cursor) - Ralph loop for Cursor CLI with token tracking and context rotation. `Backends: Cursor` `⚠️ unmaintained`
@@ -213,7 +213,6 @@ The "Ralph Wiggum" pattern: feed an agent the same prompt in a loop, with tests 
 Run many agent sessions at once, each in its own worktree, and review their output from one place.
 
 - [1Code](https://github.com/21st-dev/1code) - Archived desktop client for running Claude Code and Codex sessions with git-worktree isolation and a live diff view. `Backends: Claude Code, Codex` `⚠️ unmaintained`
-- [ADE](https://github.com/arul28/ADE) - Real-time session sync across macOS, Windows, iOS, web, and terminal. `Backends: Claude Code, Codex, Cursor, Droid, OpenCode`
 - [ADHDev](https://github.com/vilmire/adhdev) - Self-hosted daemon and dashboard. "Repo Mesh" claims tasks into isolated worktrees and a "Refinery" gates finished branches before fast-forwarding to main.
 - [Agent Deck](https://github.com/asheshgoplani/agent-deck) - One TUI for tracking and switching between many agent sessions. `Backends: Claude Code, Gemini CLI, OpenCode, Codex, Copilot, Crush, Cursor`
 - [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires) - Session manager that runs many agents in parallel across branches, watched from a TUI or browser, with optional worktree or container isolation. Backed by Mozilla.ai. `Backends: Claude Code, OpenCode, Mistral Vibe, Codex, Gemini CLI, Copilot CLI, Pi, Droid`
@@ -270,13 +269,14 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Code Conductor](https://github.com/ryanmac/code-conductor) - GitHub-native orchestration for parallel Claude Code sub-agents without merge conflicts. `Backends: Claude Code` `⚠️ unmaintained`
 - [Codealong](https://github.com/codealong/codealong) - Desktop app for macOS and Linux that finds every coding agent session on your machine, wherever it started, and shows them on one board by repo, worktree, branch and PR, with approvals and replies from a floating bar. `Backends: Claude Code, Codex, OpenCode, Antigravity, Cursor`
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Desktop and web command centre wrapping OpenCode sessions with projects, worktrees, and git integration.
-- [codex-orchestrator](https://github.com/kingbootoshi/codex-orchestrator) - Delegates tasks to Codex agents over tmux, driven by a Claude Code orchestrator. `Backends: Codex, Claude Code`
+- [codex-orchestrator](https://github.com/kingbootoshi/codex-orchestrator) - Delegates tasks to Codex agents over tmux, driven by a Claude Code orchestrator. `Backends: Codex, Claude Code` `⚠️ unmaintained`
 - [CodexMonitor](https://github.com/Dimillian/CodexMonitor) - Native macOS app for monitoring and driving many Codex sessions. `Backends: Codex` `⚠️ unmaintained`
 - [Collaborator](https://github.com/collabs-inc/collab-public) - Native desktop app that arranges terminals, editors, and files for agent work on an infinite canvas.
 - [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) - Live messaging so agents on the same repo see which files each other has claimed before editing. `Backends: Claude Code, Codex, Cursor, Gemini CLI, Grok Build`
 - [Conductor (Microsoft)](https://github.com/microsoft/conductor) - CLI for defining and running multi-agent workflows on the Copilot SDK and Anthropic Agent SDK. `Backends: Copilot, OpenAI, Claude`
 - [Constellagent](https://github.com/owengretzinger/constellagent) - macOS app giving each agent its own terminal, editor, and isolated git worktree in one window. `⚠️ unmaintained`
 - [Crystal](https://github.com/stravu/crystal) - Desktop app for parallel Codex and Claude Code sessions in worktrees. Renamed to Nimbalyst, now open source. `⚠️ unmaintained`
+- [DAEX](https://github.com/arul28/DAEX) - Real-time session sync across macOS, Windows, iOS, web, and terminal. Formerly ADE. `Backends: Claude Code, Codex, Cursor, Droid, OpenCode`
 - [dev-3.0](https://github.com/h0x91b/dev-3.0) - "Mission control for the one-person studio." Kanban, worktrees, and a tmux fleet runner. `Backends: Claude Code, Codex, Gemini CLI, OpenCode`
 - [diri](https://github.com/cristicretu/diri) - Native workspace that runs Claude Code, Codex, Cursor, and Gemini in parallel worktrees, with diff review and PR checks in place. `Backends: Claude Code, Codex, Cursor, Gemini`
 - [dmux](https://github.com/standardagents/dmux) - Dev-agent multiplexer that runs agents in isolated worktrees over tmux.
@@ -359,7 +359,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Terragon OSS](https://github.com/terragon-labs/terragon-oss) - Source of the remote background-agent orchestrator, released when the company shut down in February 2026. `⚠️ unmaintained`
 - [tlbx](https://github.com/tlbx-ai/tlbx) - Self-hosted terminal and browser multiplexer for persistent shells and coding agents across Windows, macOS, and Linux.
 - [tmux-ide](https://github.com/wavyrai/tmux-ide) - Visual app shell over ordinary tmux sessions, adding agent-status indicators while tmux keeps handling processes and persistence.
-- [Toad](https://github.com/batrachianai/toad) - Unified terminal interface for running several CLI agents.
+- [Toad](https://github.com/batrachianai/toad) - Unified terminal interface for running several CLI agents. `⚠️ unmaintained`
 - [Traycer](https://github.com/traycerai/traycer) - Bring-your-own-agent workspace with shared context across models, agent-to-agent messaging, and shareable boards.
 - [Troupe](https://github.com/hitianqi/troupe) - Has an orchestrator draft a plan for your approval, then runs each role in its own tmux window and git worktree, with a panel showing which agents need your input. `Backends: Claude Code, Codex`
 - [tuios](https://github.com/Gaurav-Gosain/tuios) - Terminal multiplexer and window manager with daemon-backed persistent sessions that tracks coding agents across panes and surfaces what they need in a unified inbox. `Backends: Claude Code, Codex`
@@ -407,6 +407,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [gwm-cli](https://github.com/kbrdn1/gwm-cli) - Rust CLI and TUI git worktree manager that bootstraps project setup, links issues, and shows which AI agent is working where.
 - [gwq](https://github.com/d-kuro/gwq) - Fuzzy-finder git worktree CLI with a status dashboard and tmux integration, built with running parallel AI coding agents as a primary use case.
 - [Katakate (k7)](https://github.com/Katakate/k7) - Self-hosted VM sandbox infrastructure with CLI, API, and Python SDK.
+- [kora](https://github.com/runkora/kora) - Open-source control plane that runs agent harnesses such as Claude Code, Codex, and OpenCode on your own Kubernetes cluster, adding per-agent identity, policy checks, scoped credentials, sandboxes, and budgets. `Backends: Claude Code, Codex, OpenCode`
 - [Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Official Kubernetes SIG custom resource for declarative isolated agent runtimes, backed by gVisor or Kata.
 - [Landrun](https://github.com/Zouuup/landrun) - Runs any Linux process in an unprivileged Landlock sandbox, kernel-native.
 - [Leash](https://github.com/strongdm/leash) - StrongDM's container wrapper that enforces Cedar policies on agent activity. `⚠️ unmaintained`
@@ -434,7 +435,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [Treehouse](https://github.com/kunchenguid/treehouse) - Keeps a reusable pool of isolated git worktrees, or Jujutsu workspaces, so parallel agent sessions get a clean environment instantly without losing installed dependencies or build caches.
 - [Vercel Sandbox](https://github.com/vercel/sandbox) - Vercel's ephemeral compute primitive for untrusted or agent-generated code.
 - [VibeTree](https://github.com/sahithvibudhi/vibe-tree) - Runs every coding agent in its own git worktree and branch, as desktop app, web UI, or CLI. `Backends: Claude Code, Codex, Gemini, Aider`
-- [Warren](https://github.com/jayminwest/warren) - Runs Pi and Claude Code sessions as isolated, observable workloads on local, Docker, or Kubernetes runtimes, with spend limits, live intervention, and automatic git delivery. `Backends: Pi, Claude Code`
+- [Warren](https://github.com/jayminwest/warren) - Runs Pi and Claude Code sessions as isolated, observable workloads on local, Docker, or Kubernetes runtimes, with spend limits, live intervention, and automatic git delivery. `Backends: Pi, Claude Code` `⚠️ unmaintained`
 - [workmux](https://github.com/raine/workmux) - Pairs git worktrees with tmux, kitty, WezTerm, or Zellij windows for parallel agent work.
 - [Worktrunk](https://github.com/max-sixty/worktrunk) - Makes worktrees as easy as branches, built for running agents in parallel. `Backends: anything you can launch from a shell`
 - [yolobox](https://github.com/finbarr/yolobox) - Container wrapper that grants full sudo inside while keeping the host home directory out of reach.
@@ -473,7 +474,7 @@ What feeds the factory: issue trackers built for agents, PRD-to-task tools, and 
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) - Splits `specs/` (current truth) from `changes/` (proposals), each change with its own proposal, design, and tasks.
 - [perles](https://github.com/zjrosen/perles) - Query language, dependency views, and multi-view kanban TUI for Beads, doubling as a multi-agent control plane.
 - [Roast](https://github.com/Shopify/roast) - Shopify's Ruby DSL for structured AI workflows that interleave deterministic steps with agentic ones. `Backends: Claude Code, Pi`
-- [Shotgun](https://github.com/shotgun-sh/shotgun) - Indexes your codebase and turns feature requests into staged, file-level specs so coding agents stay on task. `Backends: Claude Code, Codex, Cursor, Antigravity`
+- [Shotgun](https://github.com/shotgun-sh/shotgun) - Indexes your codebase and turns feature requests into staged, file-level specs so coding agents stay on task. `Backends: Claude Code, Codex, Cursor, Antigravity` `⚠️ unmaintained`
 - [Spec-Driven Develop](https://github.com/zhu1090093659/spec_driven_develop) - Markdown skills that take an agent through architecture-first planning, task breakdown, GitHub issue and PR tracking, and findings-first review, for any Markdown-capable coding agent. `Backends: Claude Code, Codex, Cursor`
 - [spec-kit](https://github.com/github/spec-kit) - GitHub's toolkit for spec-driven development: spec, plan, tasks, code, with a project constitution. Works across 30+ agents.
 - [spec-kitty](https://github.com/spec-kitty/spec-kitty) - CLI that turns a PRD into specs, plans, and tasks, then runs each work package in its own git worktree with review and acceptance gates before merge. `Backends: Claude Code, Cursor, Copilot, Gemini, Windsurf, OpenCode, Qwen, Codex`
@@ -651,6 +652,7 @@ First-hand accounts from teams that built and ran a factory.
 - [The self-driving codebase: Building Horizon at WorkOS](https://workos.com/blog/project-horizon) - Matt Dzwonczyk and Jason Barry, WorkOS, May 2026. Webhook-driven agents in cloud sandboxes with humans keeping review.
 - [Under the River](https://shopify.engineering/under-the-river) - Javier Moreno and River, Shopify, May 2026. River is a Slack-native agent that writes code, runs tests, and co-authors one in eight merged Shopify PRs.
 - [Building a software factory on our scariest code](https://launchdarkly.com/blog/building-a-software-factory-on-our-scariest-code/) - Alexis Georges, LaunchDarkly, August 2026. Rewrote 66,000 lines of legacy React in six weeks with agents behind feature flags.
+- [Welcome to Glass Town: building a software factory with a paper trail](https://aaif.io/blog/welcome-to-glass-town-building-a-software-factory-with-a-paper-trail) - Rizel Scarlett, Agentic AI Foundation, October 2026. Specialized worker agents run autonomously on remote machines while session history and commits stay linked and visible for review, with cheaper models and retry limits controlling token cost.
 - [Introducing Loom: agent memory that keeps up with your code](https://clickhouse.com/blog/introducing-loom-agent-memory-that-keeps-up-with-your-code) - James Cunningham and Lareb Zafar, ClickHouse, November 2026. ClickHouse describes why its autonomous contributor needs persistent findings and how Loom links them to a shared code index.
 - [Introducing Xirp](https://portal.spotify.com/blog/introducing-xirp) - Tyson Singer, Spotify, August 2026. Vendor-neutral platform for running multiple AI coding agents at once in isolated worktrees, preserving context across sessions and tools; over 1,300 Spotify engineers use it.
 - [How we built a software factory to drive Astro's GitHub issue count to zero](https://blog.cloudflare.com/astro-issue-triage/) - Cloudflare, August 2026. Isolated subagents in GitHub Actions reproduced, diagnosed, and patched bugs, cutting open issues from 200 to about 30.
@@ -686,6 +688,7 @@ First-hand accounts from teams that built and ran a factory.
 - [How StrongDM's AI team build serious software without even looking at the code](https://simonwillison.net/2026/feb/7/software-factory/) - Simon Willison, February 2026.
 - [Software Factories, Light and Dark](https://addyosmani.com/blog/software-factories/) - Addy Osmani, July 2026. Light factories keep judgment upstream; dark factories ship code nobody read and accumulate "comprehension debt."
 - [Entering the AI Software Factory Era](https://launchdarkly.com/blog/entering-the-ai-software-factory-era/) - Jonathan Nolen, LaunchDarkly, July 2026. Argues code review, not code writing, is now the bottleneck, and that specification-driven development with strong runtime controls is the fix.
+- [Why AI software factories won't always look like factories](https://launchdarkly.com/blog/why-ai-software-factories-wont-always-look-like-factories/) - Ramon Niebla, LaunchDarkly, September 2026. Argues legacy codebases need systems that make them workable for agents, not just task specs, and that an agent's mistakes are ownership problems for the system to fix.
 - [Highlights from my conversation about agentic engineering on Lenny's Podcast](https://simonwillison.net/2026/Apr/2/lennys-podcast/) - Simon Willison, April 2026. Includes StrongDM's "nobody reads the code" policy.
 - [Built by Agents, Tested by Agents, Trusted by Whom?](https://law.stanford.edu/2026/02/08/built-by-agents-tested-by-agents-trusted-by-whom/) - Stanford Law CodeX, February 2026.
 - [The Dark Factory pattern](https://aipatternbook.com/dark-factory) - Encyclopedia of Agentic Coding Patterns.
@@ -712,6 +715,7 @@ First-hand accounts from teams that built and ran a factory.
 - [dark factory](https://www.nibzard.com/dark-factory) - Nikola Balić, July 2026. Argues that slow teams are usually limited by unclear goals and decision ownership, not coding capacity, so agent fleets risk industrializing poor judgment rather than fixing it.
 - [Everyone building a software factory wants the same proof](https://devinterrupted.substack.com/p/everyone-building-a-software-factory) - Andrew Zigler and Ben Lloyd Pearson, Dev Interrupted, August 2026. Interviews leaders at HumanLayer, Warp, AWS, and Asana and finds factories show throughput numbers but no evidence yet of long-term maintainability or ROI.
 - [The engineer's guide to building a software factory](https://leaddev.com/software-quality/the-engineers-guide-to-building-a-software-factory) - Chris Kelly, LeadDev, September 2026. Describes three factory "production lines" (PR to merge, ticket to PR, alert to resolution), with a case study of 728 PRs in two weeks.
+- [Software Engineering Is Becoming Factory Engineering](https://www.warp.dev/blog/factory-engineering-software-factories) - Ben Holmes, Warp, November 2026. Argues the job is shifting from writing code to designing the system of agents that does the work, tracked by cost and quality metrics.
 
 ### Gas Town and Beads
 
@@ -799,6 +803,10 @@ First-hand accounts from teams that built and ran a factory.
 - [Inside Steve Yegge's Software Factory](https://re-cinq.com/podcast/steve-yegge-software-factory) - Benedikt Stemmildt interviews Steve Yegge, re:cinq's Rethink Engineering podcast, September 2026. Running a 50-agent factory and cutting 40% of it after its agents stalled.
 - [The battle to replace GitHub: building assembly lines for software, and why no one finishes projects anymore](https://linearb.io/dev-interrupted/podcast/github-outages-software-factories-agentic-assembly-lines) - Ben Lloyd Pearson and Andrew Zigler, Dev Interrupted, August 2026. Argues agentic PRs now pile up faster than review can clear them, and previews a roundtable on measuring whether a software factory actually works.
 - [1049: WTF is a Software Factory?](https://syntax.fm/show/1049) - Wes Bos and Scott Tolinski with guest Adam Jacob of Swamp Club, Syntax, October 2026. Covers what makes a software factory, black-box testing, domain-driven design, and adversarial accessibility review as ways to build trust in AI-generated code.
+- [Agentic SDLC at Uber: Building Blocks for Uber's Software Factory](https://ai.engineer/talks/agentic-sdlc-at-uber-building-blocks-for-uber-s-software-factory) - Uday Kiran Medisetty and Adam Huda, AI Engineer World's Fair 2026.
+- [Are Software Factories the Future of AI Development?](https://www.spreaker.com/episode/s1e5-are-software-factories-the-future-of-ai-development-juri-strumpflohner--75319866) - Juri Strumpflohner on The AI Dev Craft Show, September 2026.
+- [Factory's Matan Grinberg: The Coming "Dark Factory" Where Software Builds Itself](https://sequoiacap.com/podcast/factorys-matan-grinberg-the-coming-dark-factory-where-software-builds-itself) - Training Data, Sequoia Capital, November 2026.
+- [Factory's Matan Grinberg and Eno Reyes Unleash the Droids on Software Development](https://sequoiacap.com/podcast/training-data-factory) - Training Data, Sequoia Capital, November 2026.
 
 ## Books
 
