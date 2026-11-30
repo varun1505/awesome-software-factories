@@ -595,6 +595,7 @@ Products you pay for or cannot self-host. `💰` throughout.
 - [JetBrains Air](https://www.infoworld.com/article/4142675/jetbrains-launches-air-and-junie-cli-for-ai-assisted-development.html) - Workspace for running Junie, Claude Agent, Codex, and Gemini CLI in parallel, each in its own container or worktree. Announced March 2026. `💰`
 - [LightSprint](https://lightsprint.ai) - "Software factory for product teams." Non-engineers run parallel cloud agents with PR preview environments. `💰`
 - [Linear coding sessions](https://linear.app/changelog/2026-06-11-coding-sessions) - Delegate an issue to Linear Agent and it runs Claude Code or Codex in a managed sandbox, drafting a PR on the issue. June 2026. `💰`
+- [Mel](https://openmel.dev) - Desktop terminal for macOS, Windows, and Linux that runs a team of coding agents side by side on one task, with planning, building, testing, and approvals in one place. `Backends: Claude Code, Codex` `💰`
 - [Meta Muse Code](https://techcrunch.com/2026/08/05/meta-launches-muse-code-an-ai-agent-for-large-code-bases/) - Terminal agent for large repos that spins up sub-agents in isolated worktrees, with persistent background agents that report back. Beta August 2026. `💰`
 - [Tembo](https://tembo.io) - Connects repos, issues, and observability tools, then runs agents in isolated cloud environments to turn issues and alerts into PRs. Pivoted from Postgres hosting. `💰`
 - [Unpeel](https://unpeel.com) - Native macOS app for remote-controlling multiple CLI agent sessions with worktree isolation and iPhone control. `💰`
