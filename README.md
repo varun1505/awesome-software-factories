@@ -50,7 +50,6 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [Atomic](https://github.com/bastani-inc/atomic) - Verifiable coding agent runtime: defines the engineering process as an explicit graph of stages, checks, and approval gates instead of trusting an agent to follow instructions.
 - [Attractor](https://github.com/strongdm/attractor) - StrongDM's spec for a non-interactive coding agent "sufficient for use in a software factory." The open part of their "nobody reads the code" system. `⚠️ unmaintained`
 - [Beadhive](https://github.com/beadhive/beadhive) - An agentic software factory that closes the loop, MCP-native and wired to your issue tracker.
-- [claude-lane-stack](https://github.com/VKirill/claude-lane-stack) - One-person factory: a Claude Code PM hands tasks to cheaper writer agents in worktrees and auto-merges to main after verification. `Backends: Claude Code, Codex, Qwen, Grok, Kimi`
 - [CodeAF](https://github.com/Agent-Field/CodeAF) - Single-binary harness for open models that splits tasks into parallel branches, then checks and merges the results automatically. `Backends: OpenRouter, DeepSeek, GLM, Kimi, MiniMax, Qwen, Ollama, any OpenAI-compatible endpoint`
 - [codeden](https://github.com/leonvanzyl/codeden) - Local-first harness for coding agents: an orchestrator runs project managers and agent sessions, with everything traceable back through GitHub.
 - [CodeMachine CLI](https://github.com/moazbuilds/CodeMachine-CLI) - Orchestrates coding agents into repeatable, long-running workflows. `⚠️ unmaintained`
@@ -79,6 +78,7 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [HAR](https://github.com/os-factory/har) - Open agent harness (CLI plus MCP) with isolated worktrees and deterministic verification. `Backends: Claude Code, Cursor, Codex, any MCP agent`
 - [Helix](https://github.com/helixml/helix) - Runs a fleet of coding agents on your own infrastructure, each with its own sandboxed desktop, planned and reviewed from a shared spec-driven Kanban board. `Backends: Claude Code, Codex, Gemini CLI, Qwen Code, any ACP agent`
 - [Helmor](https://github.com/dohooo/helmor) - Local-first workbench that runs agents through plan, run, review, test, merge, and ship, each agent in its own worktree. `Backends: Claude Code, Codex, and others`
+- [hivemill](https://github.com/volekerb/hivemill) - Self-hosted runner that gives each task one Claude Code session, re-runs its acceptance proofs, and has a fresh read-only judge review the diff before merging it mechanically. `Backends: Claude Code`
 - [Human](https://github.com/gethuman-sh/human) - Pipes tickets, docs, designs, and analytics into one pipeline with Claude driving and a human reviewing before ship. `Backends: Claude Code`
 - [Inkwell](https://github.com/disler/inkwell-agent-sandboxes-and-software-factory) - The Super Simple Software Factory running on throwaway sandboxed VMs.
 - [loki-mode](https://github.com/asklokesh/loki-mode) - PRD to deployed product: 41 agents in 8 swarms, nine quality gates, and blind three-reviewer review. Source-available under BUSL.
@@ -92,6 +92,7 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [oh-my-symphony](https://github.com/cskwork/oh-my-symphony) - Community fork of Symphony that drives eight coding CLIs from one orchestrator with a terminal kanban and web dashboard. `Backends: Codex, Claude Code, Gemini, Antigravity, Kiro, OpenCode, Pi`
 - [opencastle](https://github.com/monkilabs/opencastle) - Multi-agent orchestration setup that spans seven agent tools. `Backends: Copilot, Cursor, Claude Code, OpenCode, Windsurf, Codex, Antigravity`
 - [OpenFactory](https://github.com/BeeverForge/openfactory-core) - Tickets in, reviewed pull requests out. Self-hosted, no vendor lock-in.
+- [OpenWiz](https://github.com/openwizdev/OpenWiz) - Open kernel for agent factories: approve a plan, and Claude Code or Codex agents build, review, and merge tickets tracked as GitHub issues, on your own machines. `Backends: Claude Code, Codex`
 - [Optio](https://github.com/jonwiggins/optio) - Self-hosted engineering platform. Tickets from GitHub, Linear, Jira, or Notion become merged PRs through a Kubernetes-style reconciliation control plane, plus one-shot jobs and long-lived agents. `Backends: Claude Code, Codex, Copilot, Gemini, OpenCode, Cursor`
 - [Orbi](https://github.com/orbi-build/orbi) - "The factory that builds and operates AI software factories." GitHub issues in, runnable systems out.
 - [Oven Spring](https://github.com/shinpr/ovenspring) - Plans sprints from a product goal and takes each issue to merge under the repo's own rules: it waits for the base branch's required checks and listed review bots, blocks the commands you deny, and holds the changes you name, by path or in plain words, for your approval in Slack. `Backends: Claude Code, Codex, OpenCode`
@@ -276,6 +277,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) - Live messaging so agents on the same repo see which files each other has claimed before editing. `Backends: Claude Code, Codex, Cursor, Gemini CLI, Grok Build`
 - [Conductor (Microsoft)](https://github.com/microsoft/conductor) - CLI for defining and running multi-agent workflows on the Copilot SDK and Anthropic Agent SDK. `Backends: Copilot, OpenAI, Claude`
 - [Constellagent](https://github.com/owengretzinger/constellagent) - macOS app giving each agent its own terminal, editor, and isolated git worktree in one window. `⚠️ unmaintained`
+- [cospan](https://github.com/keli-wen/cospan) - Lets a host coding agent hand off work to peer CLIs as detached background sessions you can inspect, resume, or cancel. `Backends: Antigravity, Codex, Claude Code, DeepSeek Harness, Grok Build`
 - [Crystal](https://github.com/stravu/crystal) - Desktop app for parallel Codex and Claude Code sessions in worktrees. Renamed to Nimbalyst, now open source. `⚠️ unmaintained`
 - [DAEX](https://github.com/arul28/DAEX) - Real-time session sync across macOS, Windows, iOS, web, and terminal. Formerly ADE. `Backends: Claude Code, Codex, Cursor, Droid, OpenCode`
 - [dev-3.0](https://github.com/h0x91b/dev-3.0) - "Mission control for the one-person studio." Kanban, worktrees, and a tmux fleet runner. `Backends: Claude Code, Codex, Gemini CLI, OpenCode`
@@ -288,6 +290,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Executive](https://github.com/ncr5012/executive) - Real-time dashboard for orchestrating many Claude Code sessions. `Backends: Claude Code` `⚠️ unmaintained`
 - [factory-factory](https://github.com/purplefish-ai/factory-factory) - Workspace-based environment for running multiple Claude Code and Codex sessions in parallel. `Backends: Claude Code, Codex`
 - [FleetCode](https://github.com/built-by-as/FleetCode) - Lightweight control pane for running CLI coding agents in parallel. `Backends: Claude Code, Codex` `⚠️ unmaintained`
+- [Frame](https://github.com/kaanozhan/Frame) - Electron desktop app for spec-driven work with coding agents: up to nine terminal sessions in tab or grid layouts, with a Git panel for branches and worktrees. `Backends: Claude Code, Codex, Gemini CLI`
 - [frankenterm](https://github.com/Dicklesworthstone/frankenterm) - Terminal hypervisor for agent swarms: real-time WezTerm pane capture, state-machine pattern detection, and a JSON API to coordinate fleets.
 - [Friday](https://github.com/splashxmoon/friday-code) - Local-first desktop app that runs Claude Code, Codex, Cursor, and over a dozen other coding-agent CLIs as one team on your own computer, sharing a board and checking each other's work.
 - [Ghostex](https://github.com/maddada/Ghostex) - Native macOS workspace with low-RAM Ghostty terminals, embedded browser and editor, kanban, and mobile access.
@@ -326,6 +329,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Omnigent](https://github.com/omnigent-ai/omnigent) - Meta-harness: one orchestration layer over six agent harnesses, so you can swap harnesses without rewriting, enforce policy and sandboxing, and collaborate from any device. `Backends: Claude Code, Codex, Cursor, OpenCode, Hermes, Pi`
 - [opcode](https://github.com/winfunc/opcode) - Desktop GUI and toolkit for Claude Code: browse projects and sessions, create custom agents, run them as background processes, track usage costs, and manage MCP servers. `Backends: Claude Code`
 - [openchamber](https://github.com/openchamber/openchamber) - Workspace for running, supervising, and reviewing agent work across desktop, browser, editor, and mobile, with per-run worktrees.
+- [openharness](https://github.com/autonomous-ai/openharness) - Command center that runs coding agents across machines through a per-machine daemon, each in its own tmux pane and git worktree. `Backends: Claude Code, Codex, Cursor, OpenCode, and others`
 - [OpenKanban](https://github.com/TechDufus/openkanban) - Terminal kanban board for orchestrating agents.
 - [OpenSwarm](https://github.com/Intrect-io/OpenSwarm) - Autonomous "AI dev team" orchestrator with Discord control and Linear integration. `Backends: Claude Code`
 - [Operator](https://github.com/iishyfishyy/operator-oss) - Run many sessions in parallel across every project from one screen, local-first and worktree-isolated. `Backends: Claude Code, Codex`
@@ -600,6 +604,7 @@ Products you pay for or cannot self-host. `💰` throughout.
 - [Mel](https://openmel.dev) - Desktop terminal for macOS, Windows, and Linux that runs a team of coding agents side by side on one task, with planning, building, testing, and approvals in one place. `Backends: Claude Code, Codex` `💰`
 - [Meta Muse Code](https://techcrunch.com/2026/08/05/meta-launches-muse-code-an-ai-agent-for-large-code-bases/) - Terminal agent for large repos that spins up sub-agents in isolated worktrees, with persistent background agents that report back. Beta August 2026. `💰`
 - [Tembo](https://tembo.io) - Connects repos, issues, and observability tools, then runs agents in isolated cloud environments to turn issues and alerts into PRs. Pivoted from Postgres hosting. `💰`
+- [Tessl](https://tessl.io) - Agent-skill registry that runs skills in automated loops: review every PR, scan for security issues, find and fix failing tests. `Backends: Claude Code, Codex, Cursor, Antigravity, and any agent` `💰`
 - [Unpeel](https://unpeel.com) - Native macOS app for remote-controlling multiple CLI agent sessions with worktree isolation and iPhone control. `💰`
 - [Warp Factories](https://warp.dev/factories) - Prebuilt factory covering triage, spec, implementation, review, and verification. Early access August 2026. `💰`
 - [Warp Oz](https://warp.dev) - Orchestration platform running hundreds of sandboxed agents in parallel with audit trails and scheduled workflows. `💰`
