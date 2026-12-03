@@ -519,6 +519,7 @@ What checks agent output before it ships.
 - [OpenCode++](https://github.com/whut09/opencode-plusplus) - Reliability harness for OpenCode that adds edit boundaries, command-evidence checks, verification gates, and repair loops before a change counts as done. `Backends: OpenCode`
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding agent's run and replays it offline with no model calls, or forks it from a checkpoint onto a different model to compare. `Backends: Claude Code, Codex, and more`
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - The original open-source PR reviewer, now community-run after Qodo's commercial pivot. Review, suggestions, and Q&A.
+- [punchtape](https://github.com/neurophant/punchtape) - External state machine that gates a coding agent's finish on the declared checks passing and seals it with a checksum in a local task journal. `Backends: any agent with a shell`
 - [reviewdog](https://github.com/reviewdog/reviewdog) - Posts any linter's output as inline PR comments. Not AI itself, but a common gate layer in factories.
 - [sentrux](https://github.com/sentrux/sentrux) - Architectural sensor that scores structural health and exposes a CI-friendly gate to catch regression. `⚠️ unmaintained`
 - [software-factory-reliability](https://github.com/sjarmak/software-factory-reliability) - Executable reliability patterns and fault-injection drills for factories. Companion to "Software Factories Are Distributed Systems."
