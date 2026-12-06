@@ -555,6 +555,7 @@ Frameworks that model a software team as a set of agents. Older than the factory
 - [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) - Self-hosted unified API for running several harnesses through one control plane. `Backends: Codex, Claude Code, Hermes, Pi, DeepSeek Harness`
 - [Hive (Aden)](https://github.com/aden-hive/hive) - Compiles multi-agent objectives into deterministic execution DAGs with crash recovery, cost enforcement, and human-in-the-loop.
 - [kodo](https://github.com/ikamensh/kodo) - Directs agents through work cycles where a separate agent independently verifies each result.
+- [kwant](https://github.com/alexsergivan/kwant) - Self-hosted team of AI bots in one Rust binary whose Dev mode fills the roles of BMad Method, OpenSpec, Spec Kit, or Superpowers with bots, has a bot that did not write the change review it, and ends in a pull request you merge. `Backends: Claude Code, Codex, Grok`
 - [Markus](https://github.com/markus-global/markus) - Self-hostable, Apache-2.0 platform that turns a plain-language goal into a coordinated team of AI coding agents.
 - [MetaGPT](https://github.com/FoundationAgents/MetaGPT) - Gives agents PM, architect, engineer, and QA roles following SOPs to turn a one-line requirement into a project. `⚠️ unmaintained`
 - [metaswarm](https://github.com/dsifry/metaswarm) - Nine-phase pipeline that takes an issue through research, planning, decomposition, orchestrated implementation with adversarial review, and PR shepherding. `Backends: Claude Code, Gemini CLI, Codex`
