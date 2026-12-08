@@ -486,6 +486,7 @@ What feeds the factory: issue trackers built for agents, PRD-to-task tools, and 
 - [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) - Parses a PRD into a dependency-aware task graph and exposes next-task tools for agents to work through. `⚠️ unmaintained`
 - [Compound Engineering Plugin](https://github.com/EveryInc/compound-engineering-plugin) - Every's plugin. The `/lfg` command runs plan, execute, simplify, review, browser-test, commit, PR, and watch CI with a bounded repair loop. `Backends: Claude Code, Codex, Cursor`
 - [Conductor (gemini-cli-extensions)](https://github.com/gemini-cli-extensions/conductor) - Turns the agent into a project manager that moves every task through context, spec and plan, then implementation, before it writes code. `Backends: Antigravity, Claude Code`
+- [ctxpipe](https://github.com/ctxpipe-ai/ctxpipe) - Turns code, tickets, docs, and incidents into one git repo of Markdown, refreshed on every push and served to coding agents over MCP as cited sources. `Backends: Claude Code, Cursor, Codex, and any MCP client`
 - [fab-kit](https://github.com/sahil87/fab-kit) - Structured, spec-driven workflow for coding agents. Go.
 - [fspec](https://github.com/sengac/fspec) - Spec-driven multi-agent harness built explicitly as infrastructure for the dark factory model.
 - [Get Shit Done (GSD)](https://github.com/gsd-build/get-shit-done) - Discuss, plan, execute, verify per phase, each in a fresh context window with atomic commits. Archived, replaced by GSD Core below. `⚠️ unmaintained`
