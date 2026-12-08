@@ -22,8 +22,9 @@ export default defineConfig({
   ],
   cleanUrls: true,
   lastUpdated: true,
-  // Section links stop below the top bar and the sticky filter bar.
-  scrollOffset: 150,
+  // Section links stop just below the bars stuck at the top of the screen.
+  // EntryFilter.vue sizes .scroll-probe to end where those bars end.
+  scrollOffset: { selector: '.scroll-probe', padding: 24 },
   srcExclude: ['.github/**', 'LICENSE'],
   rewrites: {
     'README.md': 'index.md',
@@ -57,6 +58,10 @@ export default defineConfig({
     editLink: {
       pattern: `${repo}/edit/main/:path`,
       text: 'Suggest a change on GitHub',
+    },
+    lastUpdated: {
+      text: 'Last updated',
+      formatOptions: { dateStyle: 'medium', forceLocale: true },
     },
     footer: {
       message: 'Released under CC0 1.0.',

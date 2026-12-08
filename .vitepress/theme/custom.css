@@ -1,5 +1,6 @@
 /* Warm orange brand, like the glow of a factory floor. */
 :root {
+  --entry-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E");
   --vp-c-brand-1: #c2410c;
   --vp-c-brand-2: #ea580c;
   --vp-c-brand-3: #ea580c;
@@ -10,6 +11,16 @@
   --vp-c-brand-2: #f97316;
   --vp-c-brand-3: #ea580c;
   --vp-c-brand-soft: rgba(251, 146, 60, 0.14);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--vp-c-brand-3) 30%, transparent);
+}
+.vp-doc ::selection {
+  color: var(--vp-c-text-1);
+}
+input {
+  caret-color: var(--vp-c-brand-1);
 }
 
 /* Wider reading column, so entry cards fit two across. */
@@ -110,16 +121,19 @@
   mask: none;
   border-radius: inherit;
 }
-/* Arrow in the corner that shows the card opens a link. */
+/* Arrow in the corner that shows the card opens a link. Drawn as an SVG mask. */
 .vp-doc ul.entries > li.entry > a:first-child::before,
 .vp-doc ul.entries > li.entry > p > a:first-child::before {
-  content: '↗';
+  content: '';
   position: absolute;
-  top: 16px;
+  top: 20px;
   right: 18px;
-  font-size: 14px;
-  color: var(--vp-c-text-3);
-  transition: color 0.2s, transform 0.2s;
+  width: 14px;
+  height: 14px;
+  background-color: var(--vp-c-text-3);
+  -webkit-mask: var(--entry-arrow) center / contain no-repeat;
+  mask: var(--entry-arrow) center / contain no-repeat;
+  transition: background-color 0.2s, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .vp-doc ul.entries > li.entry:hover > a:first-child,
 .vp-doc ul.entries > li.entry:hover > p > a:first-child {
@@ -127,8 +141,20 @@
 }
 .vp-doc ul.entries > li.entry:hover > a:first-child::before,
 .vp-doc ul.entries > li.entry:hover > p > a:first-child::before {
-  color: var(--vp-c-brand-1);
+  background-color: var(--vp-c-brand-1);
   transform: translate(2px, -2px);
+}
+
+/* Keyboard focus on the title link outlines the whole card. */
+.vp-doc ul.entries > li.entry > a:first-child:focus-visible,
+.vp-doc ul.entries > li.entry > p > a:first-child:focus-visible {
+  outline: none;
+}
+.vp-doc ul.entries > li.entry:has(> a:first-child:focus-visible),
+.vp-doc ul.entries > li.entry:has(> p > a:first-child:focus-visible) {
+  border-color: var(--vp-c-brand-1);
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
 }
 
 /* Other links in the description sit above the card link, so they still work. */
@@ -179,12 +205,11 @@
   color: var(--vp-c-tip-1);
 }
 
-/* Unmaintained entries fade back, so live projects stand out. */
+/* Unmaintained entries get a dashed border and no fill, so live projects
+   stand out. Their text keeps full contrast. */
 .vp-doc ul.entries > li.entry[data-unmaintained] {
-  opacity: 0.72;
-}
-.vp-doc ul.entries > li.entry[data-unmaintained]:hover {
-  opacity: 1;
+  border-style: dashed;
+  background: transparent;
 }
 
 /* Set by the filter bar on entries and sections that do not match. */

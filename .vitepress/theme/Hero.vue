@@ -7,14 +7,13 @@ import { useData, withBase } from 'vitepress'
 const { frontmatter, page, site } = useData()
 const updated = computed(() =>
   page.value.lastUpdated
-    ? new Date(page.value.lastUpdated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+    ? new Date(page.value.lastUpdated).toLocaleDateString('en-US', { dateStyle: 'medium' })
     : '',
 )
 </script>
 
 <template>
   <header v-if="frontmatter.hero" class="hero">
-    <p class="eyebrow">A curated list</p>
     <h1 class="title">Awesome Software Factories</h1>
     <p class="tagline">{{ site.description }}</p>
     <ul class="stats">
@@ -57,24 +56,14 @@ const updated = computed(() =>
 .hero > * {
   position: relative;
 }
-.eyebrow {
-  margin: 0 0 10px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--vp-c-brand-1);
-}
 .title {
   margin: 0;
   font-size: clamp(32px, 5vw, 48px);
   font-weight: 800;
   line-height: 1.08;
   letter-spacing: -0.03em;
-  background: linear-gradient(120deg, var(--vp-c-text-1) 30%, var(--vp-c-brand-1));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  text-wrap: balance;
+  color: var(--vp-c-text-1);
 }
 .tagline {
   max-width: 620px;
@@ -122,6 +111,10 @@ const updated = computed(() =>
 }
 .btn:hover {
   border-color: var(--vp-c-brand-1);
+}
+.btn:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
 }
 .btn.primary {
   border-color: var(--vp-c-brand-3);
