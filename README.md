@@ -1,6 +1,6 @@
 # Awesome Software Factories [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of software factories: systems that run AI coding agents autonomously, in parallel, and in loops to turn a backlog into working software.
+> A curated list of software factories: systems that run AI coding agents autonomously, in parallel, and in loops to turn a backlog into working software. Search and filter it at [awesome-software-factories.fyi](https://awesome-software-factories.fyi).
 
 People also call these **agent factories**, and when no human reads the code at all, **dark software factories** (from the manufacturing term "lights-out factory").
 
