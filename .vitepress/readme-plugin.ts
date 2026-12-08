@@ -1,4 +1,5 @@
 import type MarkdownIt from 'markdown-it'
+import { formatStars, starsFor } from './stars'
 
 // Reshapes the README for the website without changing the README itself.
 // 1. Points the LICENSE link at GitHub, because LICENSE is not a page.
@@ -9,6 +10,7 @@ import type MarkdownIt from 'markdown-it'
 //    tags as pills and badges.
 // 5. Drops the title and tagline, because the hero at the top of the page shows them.
 // 6. Adds the number of entries to each section heading.
+// 7. Adds GitHub stars to entries that link to a GitHub repo.
 
 // Agent families for the filter. A backend tag joins a family when the pattern matches.
 const AGENTS: [string, RegExp][] = [
@@ -110,12 +112,21 @@ export function readmePlugin(md: MarkdownIt, repo: string) {
             code.content = '<span class="badge badge-paid">Paid</span>'
           }
         }
+        // 7. Stars
+        const stars = starsFor(children[0].attrGet('href') ?? '')
+        let starsHtml = ''
+        if (stars !== undefined) {
+          item.attrSet('data-stars', String(stars))
+          const label = `${stars.toLocaleString('en-US')} GitHub stars`
+          starsHtml = `<span class="stars" role="img" aria-label="${label}" title="${label}"><span class="star-icon"></span>${formatStars(stars)}</span>`
+        }
+
         // Wrap the description, so the card can stack name, text and tags.
         const firstTag = tags.length ? children.indexOf(tags[0]) : children.length
         const open = new state.Token('html_inline', '', 0)
         open.content = '<span class="desc">'
         const shut = new state.Token('html_inline', '', 0)
-        shut.content = '</span><span class="meta">'
+        shut.content = `</span><span class="meta">${starsHtml}`
         const end = new state.Token('html_inline', '', 0)
         end.content = '</span>'
         children.splice(firstTag, 0, shut)

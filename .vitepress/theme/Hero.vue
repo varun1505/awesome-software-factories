@@ -2,7 +2,7 @@
 // Header for the home page: what the list is, how big it is, and when it changed.
 // The numbers come from config.mts, which counts them in the README at build time.
 import { computed } from 'vue'
-import { useData, withBase } from 'vitepress'
+import { useData } from 'vitepress'
 
 const { frontmatter, page, site } = useData()
 const updated = computed(() =>
@@ -21,10 +21,6 @@ const updated = computed(() =>
       <li><strong>{{ frontmatter.sectionCount }}</strong> sections</li>
       <li v-if="updated">Updated <strong>{{ updated }}</strong></li>
     </ul>
-    <div class="actions">
-      <a class="btn primary" href="#open-source-factories">Browse the list</a>
-      <a class="btn" :href="withBase('/contributing')">Suggest an entry</a>
-    </div>
   </header>
 </template>
 
@@ -32,7 +28,7 @@ const updated = computed(() =>
 .hero {
   position: relative;
   margin: 8px 0 28px;
-  padding: 40px 36px 36px;
+  padding: 26px 32px 24px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 20px;
   overflow: hidden;
@@ -58,33 +54,27 @@ const updated = computed(() =>
 }
 .title {
   margin: 0;
-  font-size: clamp(32px, 5vw, 48px);
+  font-size: clamp(30px, 4.2vw, 40px);
   font-weight: 800;
-  line-height: 1.08;
+  line-height: 1.1;
   letter-spacing: -0.03em;
   text-wrap: balance;
   color: var(--vp-c-text-1);
 }
 .tagline {
-  max-width: 620px;
-  margin: 16px 0 0;
-  font-size: 17px;
-  line-height: 1.6;
+  max-width: 600px;
+  margin: 10px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
   color: var(--vp-c-text-2);
 }
 .stats {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 22px 0 0;
+  gap: 4px 18px;
+  margin: 14px 0 0;
   padding: 0;
   list-style: none;
-}
-.stats li {
-  padding: 4px 12px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 999px;
-  background: var(--vp-c-bg);
   font-size: 13px;
   color: var(--vp-c-text-2);
 }
@@ -92,42 +82,12 @@ const updated = computed(() =>
   color: var(--vp-c-text-1);
   font-variant-numeric: tabular-nums;
 }
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 26px;
-}
-.btn {
-  padding: 9px 18px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 10px;
-  background: var(--vp-c-bg);
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--vp-c-text-1);
-  text-decoration: none;
-  transition: border-color 0.2s, background 0.2s;
-}
-.btn:hover {
-  border-color: var(--vp-c-brand-1);
-}
-.btn:focus-visible {
-  outline: 2px solid var(--vp-c-brand-1);
-  outline-offset: 2px;
-}
-.btn.primary {
-  border-color: var(--vp-c-brand-3);
-  background: var(--vp-c-brand-3);
-  color: var(--vp-c-white);
-}
-.btn.primary:hover {
-  border-color: var(--vp-c-brand-2);
-  background: var(--vp-c-brand-2);
-}
 @media (max-width: 640px) {
   .hero {
-    padding: 28px 22px 24px;
+    padding: 22px 20px 20px;
+  }
+  .tagline {
+    font-size: 15px;
   }
 }
 </style>

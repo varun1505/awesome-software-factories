@@ -6,7 +6,8 @@
     "dev": "vitepress dev",
     "build": "vitepress build",
     "preview": "vitepress preview",
-    "deploy": "vitepress build && wrangler deploy"
+    "deploy": "vitepress build && wrangler deploy",
+    "stars": "node scripts/fetch-stars.mjs"
   },
   "devDependencies": {
     "vitepress": "^1.6.4",

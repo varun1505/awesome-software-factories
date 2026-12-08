@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vitepress'
 import { readmePlugin } from './readme-plugin'
+import { formatStars, starsFetched, starsFor } from './stars'
 
 // The site is the README. Nothing is copied: VitePress reads README.md
 // and serves it as the home page, so every push to main updates the site.
@@ -45,6 +46,8 @@ export default defineConfig({
       pageData.frontmatter.entryCount = readme.match(entry)?.length ?? 0
       // Sections that hold entries, so "Contents" and "License" do not count.
       pageData.frontmatter.sectionCount = readme.split(/^## /m).filter((s) => s.match(entry)).length
+      pageData.frontmatter.topFactories = topFactories(readme, 5)
+      pageData.frontmatter.starsFetched = starsFetched
     }
   },
   themeConfig: {
@@ -68,3 +71,26 @@ export default defineConfig({
     },
   },
 })
+
+// The most-starred maintained entries in "Open-source factories", for the
+// panel at the top of the home page. Stars come from .vitepress/stars.json.
+function topFactories(readme: string, count: number) {
+  const section = readme.split(/^## /m).find((s) => s.startsWith('Open-source factories')) ?? ''
+  return [...section.matchAll(/^- \[([^\]]+)\]\(([^)]+)\) [-–—] (.*)$/gm)]
+    .map(([, name, url, rest]) => ({
+      name,
+      url,
+      stars: starsFor(url) ?? 0,
+      unmaintained: rest.includes('unmaintained'),
+      // Plain text: drop the tags, keep link text, drop code marks.
+      description: rest
+        .replace(/`(Backends:|⚠️|💰)[^`]*`/g, '')
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+        .replace(/`([^`]+)`/g, '$1')
+        .trim(),
+    }))
+    .filter((f) => f.stars > 0 && !f.unmaintained)
+    .sort((a, b) => b.stars - a.stars)
+    .slice(0, count)
+    .map(({ unmaintained, ...f }) => ({ ...f, starsLabel: formatStars(f.stars) }))
+}
