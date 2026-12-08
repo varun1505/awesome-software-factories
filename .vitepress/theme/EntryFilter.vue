@@ -136,9 +136,16 @@ watch([agent, query, hideUnmaintained, freeOnly], apply)
   z-index: 5;
   margin-bottom: 24px;
   padding: 12px 0;
-  background: var(--vp-c-bg);
+  background: color-mix(in srgb, var(--vp-c-bg) 94%, transparent);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--vp-c-divider);
   font-size: 13px;
+}
+/* Below 960px the top bar scrolls away and only the 48px "Sections" bar stays. */
+@media (max-width: 959px) {
+  .entry-filter {
+    top: 48px;
+  }
 }
 .row {
   display: flex;
@@ -147,15 +154,23 @@ watch([agent, query, hideUnmaintained, freeOnly], apply)
   gap: 8px 14px;
 }
 .chips {
+  flex-wrap: nowrap;
   margin-top: 10px;
   gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  /* Fade the right edge, so it is clear the row scrolls. */
+  mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent);
+}
+.chips::-webkit-scrollbar {
+  display: none;
 }
 .search {
   flex: 1 1 200px;
   min-width: 0;
-  padding: 6px 12px;
+  padding: 7px 12px;
   border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--vp-c-bg-soft);
   color: var(--vp-c-text-1);
   font-size: 14px;
@@ -181,6 +196,7 @@ label {
   font-weight: 500;
 }
 .chips button {
+  flex: none;
   padding: 3px 11px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 999px;

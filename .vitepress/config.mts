@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vitepress'
 import { readmePlugin } from './readme-plugin'
 
@@ -22,7 +23,7 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
   // Section links stop below the top bar and the sticky filter bar.
-  scrollOffset: 190,
+  scrollOffset: 150,
   srcExclude: ['.github/**', 'LICENSE'],
   rewrites: {
     'README.md': 'index.md',
@@ -33,8 +34,17 @@ export default defineConfig({
     config: (md) => readmePlugin(md, repo),
   },
   // Put the section list on the left, like a sidebar that follows the scroll.
+  // The home page also gets a hero, with the number of entries in the list.
   transformPageData(pageData) {
     pageData.frontmatter.aside ??= 'left'
+    if (pageData.relativePath === 'index.md') {
+      const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8')
+      pageData.frontmatter.hero = true
+      const entry = /^- \[[^\]]+\]\([^)]+\) [-–—] /gm
+      pageData.frontmatter.entryCount = readme.match(entry)?.length ?? 0
+      // Sections that hold entries, so "Contents" and "License" do not count.
+      pageData.frontmatter.sectionCount = readme.split(/^## /m).filter((s) => s.match(entry)).length
+    }
   },
   themeConfig: {
     nav: [
