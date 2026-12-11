@@ -484,6 +484,7 @@ What feeds the factory: issue trackers built for agents, PRD-to-task tools, and 
 - [Agent OS](https://github.com/buildermethods/agent-os) - Injects your codebase standards into spec writing so different agents produce consistent code. By Builder Methods.
 - [AgentSPEX](https://github.com/ScaleML/AgentSPEX) - UIUC's declarative YAML spec language for agent workflows with typed steps, branching, loops, and a Docker sandbox with checkpointing.
 - [AI-DLC Workflows](https://github.com/awslabs/aidlc-workflows) - AWS Labs' workflow-steering rules for an AI-driven development life cycle. `Backends: Kiro, Cursor, Cline, Claude Code`
+- [Archcore](https://github.com/archcore-ai/archcore) - Spec-driven development and context engineering for AI coding agents. `Backends: Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode`
 - [Archon](https://github.com/coleam00/Archon) - "The first open-source harness builder for AI coding." Combines agent steps with scripts, validation gates, approvals, and isolated worktrees. By Cole Medin.
 - [autonomous-coding quickstart](https://github.com/anthropics/claude-quickstarts/tree/main/autonomous-coding) - Anthropic's demo of the initializer-plus-coding-agent harness: session one writes a feature list, later sessions make incremental progress via files and git. `Backends: Claude Agent SDK`
 - [Backlog.md](https://github.com/MrLesk/Backlog.md) - Stores the backlog as markdown task files in the repo with a CLI and terminal kanban shared by humans and agents. `Backends: Claude Code, Codex, Gemini CLI, Kiro, Cursor`
