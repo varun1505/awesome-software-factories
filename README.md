@@ -337,6 +337,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [KanDev](https://github.com/kdlbs/kandev) - Self-hostable kanban dev environment that orchestrates agents, reviews changes, and opens PRs. `Backends: any ACP agent`
 - [Kangentic](https://github.com/Kangentic/kangentic) - Desktop kanban where dragging a card starts and tracks an agent. `Backends: Claude Code, Codex, Gemini CLI, Antigravity, OpenCode, Droid, Cursor, Copilot, Aider, Ollama`
 - [KanVibe](https://github.com/rookedsysc/kanvibe) - Keyboard-first desktop kanban with embedded terminals, worktrees, and hook-driven task tracking.
+- [lpm](https://github.com/gug007/lpm) - Desktop app that runs coding agents in a built-in terminal next to a project's dev servers, each agent in its own git worktree or project copy, with a sidebar showing which one needs input. `Backends: Claude Code, Codex, Gemini CLI, Cursor CLI, OpenCode`
 - [Maestro](https://github.com/RunMaestro/Maestro) - Desktop conductor for running and monitoring many agent sessions.
 - [Maity](https://github.com/oliver-zehentleitner/maity) - Open-source hub where people and their coding agents, from any vendor, join a project and take cards from a shared board, with roles, reviews, and handovers.
 - [MonoCode](https://github.com/hardbeat920/monocode) - Desktop UI unifying ten coding-agent CLIs in one tabbed app, with an operator mode agents can use to manage their own sessions. `Backends: Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity, Pi, and more`
