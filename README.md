@@ -518,6 +518,7 @@ What feeds the factory: issue trackers built for agents, PRD-to-task tools, and 
 - [Spexcode](https://github.com/shuxueshuxue/Spexcode) - Keeps a versioned spec tree in git linked to the code it governs, detects drift, and dispatches agents into isolated worktrees to fix it. `Backends: Claude Code, Codex, OpenCode, Pi`
 - [statewright](https://github.com/statewright/statewright) - State machine guardrails that constrain which tools an agent can call in each workflow phase.
 - [Superpowers](https://github.com/obra/superpowers) - Skills framework and methodology for Claude Code: brainstorm, write plan, execute plan, TDD, systematic debugging. `Backends: Claude Code`
+- [TASKS.md](https://github.com/taskade/tasks.md) - Open Markdown format and agent skill for a build ledger in the repo that lists each clause of the request with its state, the decisions, and the evidence that each clause was built. By Taskade. `Backends: any agent that can read and write files`
 - [Tessl SDD tile](https://github.com/tesslio/spec-driven-development-tile) - Open methodology tile that makes an agent interview you, write specs, wait for approval, then implement against them. `⚠️ unmaintained`
 - [Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) - Governed Codex skill harness that routes skills through requirement freeze, plan approval, execution, and verification evidence. `Backends: Codex`
 
