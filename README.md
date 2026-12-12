@@ -625,6 +625,7 @@ Products you pay for or cannot self-host. `💰` throughout.
 
 - [8090 Software Factory](https://8090.inc) - Governed workspace where people and agents run the full SDLC, sold as an "SDLC control plane" for regulated enterprises. EY adopted it in March 2026. `💰`
 - [Amika](https://amika.dev) - A sandboxed cloud computer for every agent, plus automated or human-in-the-loop workflows. Open core at [gofixpoint/amika](https://github.com/gofixpoint/amika). `💰`
+- [Atlantic](https://getatlantic.ai) - Autonomous software factory that turns bug and support tickets into tested GitHub pull requests with browser QA video evidence. `💰`
 - [Atlassian Rovo Dev](https://www.atlassian.com/software/rovo) - Agent that plans, writes, and reviews code from a CLI and inside Bitbucket and GitHub, bundled with Jira context. `💰`
 - [Augment Cosmos](https://www.augmentcode.com/blog/cosmos-now-in-public-preview) - Coordinates agents across a whole engineering team from spec to verification. Public preview June 2026. Auggie CLI is open source. `💰`
 - [Autoheal](https://autoheal.ai) - Evaluator and Healer agents that watch an enterprise's coding and ops agents, catch regressions, and open fixes for incidents, vulnerabilities, and cost control. `💰`
