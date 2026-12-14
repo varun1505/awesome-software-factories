@@ -346,9 +346,8 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Maity](https://github.com/oliver-zehentleitner/maity) - Open-source hub where people and their coding agents, from any vendor, join a project and take cards from a shared board, with roles, reviews, and handovers.
 - [MonoCode](https://github.com/hardbeat920/monocode) - Desktop UI unifying ten coding-agent CLIs in one tabbed app, with an operator mode agents can use to manage their own sessions. `Backends: Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity, Pi, and more`
 - [MulmoTerminal](https://github.com/receptron/mulmoterminal) - Browser-based terminal grid for parallel agent sessions, color-coded by status, with tmux persistence and one-click PR creation. `Backends: Claude Code, Codex, Antigravity, Grok, Copilot CLI, Cursor CLI`
-- [ness](https://github.com/ness-dev/ness) - IDE for coding with agents where each git worktree is a tab, with status icons for working, waiting, and blocked.
 - [Muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for running coding agents on local and SSH hosts, with desktop and mobile notifications, voice replies, and screenshot paste over SSH. `Backends: Claude Code, Codex, Pi`
-
+- [ness](https://github.com/ness-dev/ness) - IDE for coding with agents where each git worktree is a tab, with status icons for working, waiting, and blocked.
 - [Nimbalyst](https://github.com/nimbalyst/nimbalyst) - Visual workspace for running agents in parallel with visual diff editing. The successor to Crystal, now open source under MIT. `Backends: Claude Code, Codex, OpenCode`
 - [NTM](https://github.com/Dicklesworthstone/ntm) - Named Tmux Manager: spawns and tiles Claude, Codex, and Gemini agents across tmux panes with a command palette.
 - [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first multi-agent orchestration layer for Claude Code with staged pipelines. `Backends: Claude Code`
