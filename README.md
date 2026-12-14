@@ -106,7 +106,7 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [Patchmill](https://github.com/rochecompaan/patchmill) - Agent-driven software factory with daily development.
 - [Pullboard](https://github.com/pullboard-dev/pullboard) - Local-first board where agents build against an approved spec in their own worktree lane and a separate agent must verify the exact commit before it merges.
 - [QualityLayer](https://github.com/maxritter/qualitylayer) - Desktop and browser app that takes a change through discuss, research, plan, outline, and implement, with an optional independent reviewer checking every requirement before it counts as done. `Backends: Claude Code, Codex, Cursor, Grok, Antigravity, Pi, OpenCode, Copilot`
-- [Ramure](https://github.com/fulcrumresearch/ramure) - Library for structuring and running multi-agent coding workflows, pitched as "build your own software factory." Formerly Druids.
+- [Ramure](https://github.com/fulcrumresearch/ramure) - Library for structuring and running multi-agent coding workflows, pitched as "build your own software factory." Formerly Druids. `⚠️ unmaintained`
 - [Sgai](https://github.com/sandgardenhq/sgai) - Sandgarden's local factory. Define the outcome in a single `GOAL.md` and a coordinated set of agents builds it, with a web dashboard showing what each agent is doing.
 - [shipmill](https://github.com/shipmill/shipmill) - Policy-driven pipeline that triages GitHub issues, fixes them, and carries the result through review, release, deploy, and rollback, with a single config file deciding how far automation may go. `Backends: Claude Code`
 - [SIS](https://github.com/sis-factory/sis-factory) - Self-improving software factory on Temporal and Podman sandboxes: label a Jira ticket and watch it move to a draft pull request on a live 3D factory-floor view.
@@ -356,7 +356,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [opcode](https://github.com/winfunc/opcode) - Desktop GUI and toolkit for Claude Code: browse projects and sessions, create custom agents, run them as background processes, track usage costs, and manage MCP servers. `Backends: Claude Code`
 - [openchamber](https://github.com/openchamber/openchamber) - Workspace for running, supervising, and reviewing agent work across desktop, browser, editor, and mobile, with per-run worktrees.
 - [openharness](https://github.com/autonomous-ai/openharness) - Command center that runs coding agents across machines through a per-machine daemon, each in its own tmux pane and git worktree. `Backends: Claude Code, Codex, Cursor, OpenCode, and others`
-- [OpenKanban](https://github.com/TechDufus/openkanban) - Terminal kanban board for orchestrating agents.
+- [OpenKanban](https://github.com/TechDufus/openkanban) - Terminal kanban board for orchestrating agents. `⚠️ unmaintained`
 - [OpenSwarm](https://github.com/Intrect-io/OpenSwarm) - Autonomous "AI dev team" orchestrator with Discord control and Linear integration. `Backends: Claude Code`
 - [Operator](https://github.com/iishyfishyy/operator-oss) - Run many sessions in parallel across every project from one screen, local-first and worktree-isolated. `Backends: Claude Code, Codex`
 - [Orca](https://github.com/stablyai/orca) - Fans one prompt across several agents, each in its own worktree, then compares and merges the winner. Desktop, mobile, and remote runtime. `Backends: Codex, Claude Code, OpenCode, Pi`
@@ -489,7 +489,7 @@ What feeds the factory: issue trackers built for agents, PRD-to-task tools, and 
 - [adlc-team-skills](https://github.com/tikalk/adlc-team-skills) - Agent skills that inject team context and decision records (PDRs, ADRs, CDRs) into coding agents at session start so they work with team knowledge instead of as strangers. `Backends: Claude Code, Codex, OpenCode, Cursor, Copilot, and more`
 - [Agent Kernel](https://github.com/oguzbilgic/agent-kernel) - A minimal kernel of markdown files that makes any coding agent stateful across sessions. `⚠️ unmaintained`
 - [Agent OS](https://github.com/buildermethods/agent-os) - Injects your codebase standards into spec writing so different agents produce consistent code. By Builder Methods.
-- [AgentSPEX](https://github.com/ScaleML/AgentSPEX) - UIUC's declarative YAML spec language for agent workflows with typed steps, branching, loops, and a Docker sandbox with checkpointing.
+- [AgentSPEX](https://github.com/ScaleML/AgentSPEX) - UIUC's declarative YAML spec language for agent workflows with typed steps, branching, loops, and a Docker sandbox with checkpointing. `⚠️ unmaintained`
 - [AI-DLC Workflows](https://github.com/awslabs/aidlc-workflows) - AWS Labs' workflow-steering rules for an AI-driven development life cycle. `Backends: Kiro, Cursor, Cline, Claude Code`
 - [Archcore](https://github.com/archcore-ai/archcore) - Spec-driven development and context engineering for AI coding agents. `Backends: Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode`
 - [Archon](https://github.com/coleam00/Archon) - "The first open-source harness builder for AI coding." Combines agent steps with scripts, validation gates, approvals, and isolated worktrees. By Cole Medin.
@@ -593,7 +593,7 @@ Frameworks that model a software team as a set of agents. Older than the factory
 - [Devika](https://github.com/stitionai/devika) - Open Devin alternative that breaks instructions into steps, researches, and writes code. `⚠️ unmaintained`
 - [Fusion Harness](https://github.com/disler/fusion-harness) - Fuses 2-5 frontier models into one architect/builder pipeline with debate and merged plans, instead of racing them separately. `Backends: Pi`
 - [GPT-Engineer](https://github.com/AntonOsika/gpt-engineer) - Spec to code from the CLI. The precursor to Lovable. Archived. `⚠️ unmaintained`
-- [GPT-Pilot](https://github.com/Pythagora-io/gpt-pilot) - Builds an app through spec writer, architect, developer, reviewer, and debugger agents. The README reports malicious code was found in the repo between August 2025 and June 2026; rotate credentials if you ran it then.
+- [GPT-Pilot](https://github.com/Pythagora-io/gpt-pilot) - Builds an app through spec writer, architect, developer, reviewer, and debugger agents. The README reports malicious code was found in the repo between August 2025 and June 2026; rotate credentials if you ran it then. `⚠️ unmaintained`
 - [GraphCode](https://github.com/scgopi/GraphCode) - macOS app and background daemon for running, connecting, and steering several live coding-agent sessions as a graph of loops.
 - [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) - Self-hosted unified API for running several harnesses through one control plane. `Backends: Codex, Claude Code, Hermes, Pi, DeepSeek Harness`
 - [Hive (Aden)](https://github.com/aden-hive/hive) - Compiles multi-agent objectives into deterministic execution DAGs with crash recovery, cost enforcement, and human-in-the-loop.
@@ -886,7 +886,7 @@ How to measure whether a factory works.
 - [METR time horizons](https://metr.org/time-horizons/) - The length of task an agent can complete at 50% success, doubling roughly every seven months. See [the original paper](https://arxiv.org/abs/2503.14499).
 - [Aider polyglot benchmark](https://github.com/Aider-AI/polyglot-benchmark) - 225 Exercism problems across six languages. `⚠️ unmaintained`
 - [(When) Should a Software Factory be Lights-off? Benchmarking Code Review Agents on Bug Detection](https://arxiv.org/abs/2610.13668) - Yang, He, Cheng, Butler, Murphy-Hill, Badea, Bird, October 2026. CRBugBench: open-source and proprietary bug-tagged PR review tasks testing whether AI review agents can safely gate a lights-off factory.
-- [The Agent Sandbox Taxonomy](https://github.com/kajogo777/the-agent-sandbox-taxonomy) - Open taxonomy and scoring framework that rates 27 agent sandboxes, including several used to isolate coding agents, across seven defense layers and seven threat categories.
+- [The Agent Sandbox Taxonomy](https://github.com/kajogo777/the-agent-sandbox-taxonomy) - Open taxonomy and scoring framework that rates 27 agent sandboxes, including several used to isolate coding agents, across seven defense layers and seven threat categories. `⚠️ unmaintained`
 
 ## Related lists
 
