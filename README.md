@@ -422,6 +422,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [Agent Executor (ax)](https://github.com/google/ax) - Google's open-source distributed agent runtime.
 - [agent-sandbox](https://github.com/mattolson/agent-sandbox) - Local environment with minimal filesystem access, a network firewall, and secret injection for agents. `Backends: Claude Code, Codex, Gemini, OpenCode, Copilot`
 - [agent-worktree](https://github.com/nekocode/agent-worktree) - Git worktree workflow tool for isolated, parallel agent environments.
+- [Agent37](https://www.agent37.com) - Persistent cloud sandboxes and full Linux VMs where coding agents keep their files between runs, sleep when idle, and start from ready templates. `Backends: Claude Code, Codex, OpenCode` `💰`
 - [agentbox](https://github.com/madarco/agentbox) - Runs Claude Code, Codex or any agent in parallel, each in an isolated box (a container or VM on your Mac, your own server, or a cloud sandbox) that works with your skills, memories and subscription. `Backends: Claude Code, Codex, OpenCode, Grok Build`
 - [agentree](https://github.com/AryaLabsHQ/agentree) - Create and manage isolated git worktrees for coding agents. Single purpose. `⚠️ unmaintained`
 - [AIO Sandbox](https://github.com/agent-infra/sandbox) - All-in-one Docker sandbox with browser, shell, filesystem, MCP, and VS Code Server.
