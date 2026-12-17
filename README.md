@@ -65,6 +65,7 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [Even Keel](https://github.com/NamerekT/even-keel) - Local service that works through a project's tasks one at a time in dependency order, one agent session and worktree per task, waits out subscription usage limits, and takes tasks from its built-in tracker or from Huly, GitHub, GitLab, Linear, Jira or Forgejo issues. `Backends: Claude Code, Codex, OpenCode, Copilot CLI`
 - [Fabrika](https://github.com/berkaycubuk/fabrika) - Minimalist software factory that runs on your own computer.
 - [Fabro](https://github.com/fabro-sh/fabro) - "The open source dark software factory for expert engineers." Rust.
+- [factory (uiverify)](https://github.com/uiverify/factory) - A macOS dark factory that turns GitHub issues into reviewed pull requests by running background Claude Code workers in git worktrees, with Codex as a second reviewer. `Backends: Claude Code, Codex`
 - [Factory (watt-mind)](https://github.com/watt-mind/factory) - Self-improving agentic loop runtime where git is the source of truth and CI is the gate.
 - [Finn-loop](https://github.com/finna/Finn-loop) - Three Claude Code skills, spec, build, review, and humans merge. `Backends: Claude Code`
 - [Fluent](https://github.com/mrinalwadhwa/fluent) - Turns vision docs, bug reports, and production logs into working software and improves its own process as it goes.
