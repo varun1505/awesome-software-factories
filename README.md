@@ -651,6 +651,7 @@ Products you pay for or cannot self-host. `💰` throughout.
 - [Factory.ai](https://factory.ai) - Specialized "droids" (code, review, docs, test, knowledge) coordinated by a dispatcher across the SDLC. The company that put "software factory" on the map. `💰`
 - [GitLab Duo Agent Platform](https://about.gitlab.com/blog/introduction-to-gitlab-duo-agent-platform/) - Agents with access to an org's full GitLab context (issues, MRs, pipelines, security findings) that can open MRs under guardrails. GA January 2026. `💰`
 - [Hoplite](https://hoplite.sh) - Moves your local agent setup (sessions, MCP servers, CLIs) to the cloud for parallel runs. `💰`
+- [J&Jo](https://jandjo.com/) - Software factory for teams. Agents work in parallel on tickets from Jira, GitLab or GitHub, questions go to the right person, and by default a named person approves every merge. `💰`
 - [JetBrains Air](https://www.infoworld.com/article/4142675/jetbrains-launches-air-and-junie-cli-for-ai-assisted-development.html) - Workspace for running Junie, Claude Agent, Codex, and Gemini CLI in parallel, each in its own container or worktree. Announced March 2026. `💰`
 - [LightSprint](https://lightsprint.ai) - "Software factory for product teams." Non-engineers run parallel cloud agents with PR preview environments. `💰`
 - [Linear coding sessions](https://linear.app/changelog/2026-06-11-coding-sessions) - Delegate an issue to Linear Agent and it runs Claude Code or Codex in a managed sandbox, drafting a PR on the issue. June 2026. `💰`
