@@ -263,6 +263,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [automaker](https://github.com/AutoMaker-Org/automaker) - Kanban board that turns tickets into working code, each card in its own worktree with tests run and committed automatically. `⚠️ unmaintained`
 - [bb](https://github.com/get-bb/bb) - Self-controlling agentic IDE that orchestrates agents in live threads from desktop, web, CLI, or HTTP API.
 - [Berd](https://github.com/block/berd) - Block's open-source desktop app for working with any model-backed coding agent, built on a Goose backend sidecar.
+- [Branchloom](https://github.com/mschr703/branchloom) - Windows desktop board for planning tasks, running coding agents in parallel in separate Git worktrees, and reviewing diffs before integration (source-available, PolyForm Noncommercial 1.0.0). `Backends: Claude Code, Codex CLI`
 - [Calyx](https://github.com/yuuichieguchi/Calyx) - Native macOS terminal app built on Ghostty for running and supervising multiple coding agents, with an approval inbox and code-review view. `Backends: Claude Code, Codex, OpenCode, Hermes, Grok, Pi`
 - [Camelot](https://github.com/T0ha/camelot) - Kanban-based coding agent orchestrator in Elixir, built on KISS.
 - [Canopy](https://github.com/juliensimon/canopy) - Native macOS app that runs several Claude Code sessions in parallel tabs, each in its own git worktree and sandbox, with collision detection and one-click merge. `Backends: Claude Code`
