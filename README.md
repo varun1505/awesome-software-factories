@@ -564,6 +564,7 @@ What checks agent output before it ships.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding agent's run and replays it offline with no model calls, or forks it from a checkpoint onto a different model to compare. `Backends: Claude Code, Codex, and more`
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - The original open-source PR reviewer, now community-run after Qodo's commercial pivot. Review, suggestions, and Q&A.
 - [punchtape](https://github.com/neurophant/punchtape) - External state machine that gates a coding agent's finish on the declared checks passing and seals it with a checksum in a local task journal. `Backends: any agent with a shell`
+- [quality-gate (receipts)](https://github.com/wesleysmyth/receipts/tree/main/skills/quality-gate) - Claude Code skill that adds a per-project Stop hook, which blocks the agent from ending its turn while the project's checks fail and is switched on and off by a sentinel file. `Backends: Claude Code`
 - [reviewdog](https://github.com/reviewdog/reviewdog) - Posts any linter's output as inline PR comments. Not AI itself, but a common gate layer in factories.
 - [sentrux](https://github.com/sentrux/sentrux) - Architectural sensor that scores structural health and exposes a CI-friendly gate to catch regression. `⚠️ unmaintained`
 - [software-factory-reliability](https://github.com/sjarmak/software-factory-reliability) - Executable reliability patterns and fault-injection drills for factories. Companion to "Software Factories Are Distributed Systems."
