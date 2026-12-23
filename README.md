@@ -699,6 +699,7 @@ Products you pay for or cannot self-host. `💰` throughout.
 - [Buddy Sandboxes](https://buddy.works/docs/sandboxes/introduction) - Persistent Ubuntu machines in the Buddy.Works cloud for running coding agents, with snapshots, public endpoints, SSH, and Claude Code preinstalled. `💰`
 - [Coder](https://coder.com/solutions/agents) - Self-hosted platform that runs agents inside enterprise-controlled dev environments with spend controls and audit logs. Core is open source. `💰`
 - [Daytona](https://daytona.io) - Fast-starting sandboxes for agent code. Went closed source in June 2026. `💰`
+- [Depot Sandboxes](https://depot.dev/products/sandboxes) - Isolated Linux microVMs for coding agents on x86-64 or ARM64, with Docker support and a Node.js SDK for running commands and working with files. `💰`
 - [DigitalOcean Managed Agents](https://www.digitalocean.com/products/managed-agents) - Runs agent sessions in per-session Firecracker microVMs with governed access to 16,000+ tools through a managed MCP endpoint. `Backends: Claude Code, Codex, OpenCode, and more` `💰`
 - [Groundbox](https://groundbox.dev) - Firecracker microVM sandboxes for coding agents, forkable from one prepared sandbox and driven by API, SDKs or MCP, plus GitHub Actions runners and a merge queue for the pull requests agents open. `💰`
 - [Kilo](https://kilo.ai) - Open-source, model-agnostic coding agent with a cloud service. Acquired by Anaconda in July 2026.
