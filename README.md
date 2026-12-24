@@ -76,7 +76,6 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [Foreman](https://github.com/VisionForge-OU/foreman) - TUI that supervises headless Claude Code agents through a gated delivery pipeline. `Backends: Claude Code`
 - [Forge](https://github.com/LucasDuys/forge) - Brainstorm-to-commit pipeline for Claude Code: a one-line idea becomes a tested, reviewed, committed branch. `Backends: Claude Code`
 - [Forgeo](https://github.com/lucaGazzola/forgeo) - Scheduled factory that keeps the backlog as a plain JSON file, runs an agent on each task, and commits straight to main. No branches, no PRs. `Backends: Claude Code, Codex, OpenCode`
-- [Foundry](https://github.com/bifrost5/foundry) - Persistent control plane that resumes agent work across multi-day projects without losing context.
 - [Fusion](https://github.com/Runfusion/Fusion) - "Your software factory." Multi-node orchestrator with a kanban board, plan-review-execute gates, per-task worktrees, and hierarchical missions.
 - [Gas City](https://github.com/gastownhall/gascity) - Gas Town's reusable parts repackaged as a composable SDK: declarative config, work routing, and health monitoring for building your own agent factory. `Backends: Claude Code, Codex, Gemini CLI`
 - [Gas Town](https://github.com/gastownhall/gastown) - Steve Yegge's multi-agent orchestrator. A Mayor dispatches work to colonies of 20-30 parallel agents, with Witness and Deacon roles supervising, and Beads as memory. `Backends: Claude Code, Codex, Copilot, Gemini, Cursor, Kiro, Amp, OpenCode, and more`
@@ -206,7 +205,7 @@ The "Ralph Wiggum" pattern: feed an agent the same prompt in a loop, with tests 
 - [lalph](https://github.com/tim-smart/lalph) - Source-agnostic Ralph-style loop.
 - [LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) - Long-running harness that splits work into manager, executor, and auditor roles so only independently verified results persist.
 - [Loop Engineering (cobusgreyling)](https://github.com/cobusgreyling/loop-engineering) - Seven production loop patterns plus CLI tools that score readiness, scaffold state, estimate cost, detect drift, and isolate worktrees.
-- [loop-engineering](https://github.com/selmakcby/loop-engineering) - Claude Code skill for a self-running loop gated by a verification check the agent cannot fool, plus a max-turns budget. `Backends: Claude Code`
+- [loop-engineering](https://github.com/selmakcby/loop-engineering) - Claude Code skill for a self-running loop gated by a verification check the agent cannot fool, plus a max-turns budget. `Backends: Claude Code` `⚠️ unmaintained`
 - [Looper](https://github.com/ksimback/looper) - Claude Code skill that interviews you to design a review-gated agent loop, with stop conditions and budget caps, before you run it. `Backends: Claude Code, Codex`
 - [loopgate_harness](https://github.com/rxdt/loopgate_harness) - Repo-native loop where each iteration must update specs and pass gates before it commits.
 - [LoopTroop](https://github.com/looptroop-ai/LoopTroop) - An LLM council plans the work, then Ralph-style loops retry failed units with fresh context on OpenCode worktrees. `Backends: OpenCode`
@@ -460,7 +459,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [CubePod](https://github.com/cubeplexai/cubepod) - MicroVM execution platform for AI agents with a persistent, writable root filesystem.
 - [E2B](https://github.com/e2b-dev/e2b) - Open-source Firecracker microVM sandboxes that start in under 200ms. Framework-agnostic.
 - [Fence](https://github.com/fencesandbox/fence) - Container-free sandbox that restricts network and filesystem for commands.
-- [Git Worktree Runner (gtr)](https://github.com/coderabbitai/git-worktree-runner) - Portable worktree CLI that automates per-branch setup with AI tool integration.
+- [Git Worktree Runner (gtr)](https://github.com/coderabbitai/git-worktree-runner) - Portable worktree CLI that automates per-branch setup with AI tool integration. `⚠️ unmaintained`
 - [Gondolin](https://github.com/earendil-works/gondolin) - Linux microVM sandbox with a TypeScript control plane that enforces host-side network, filesystem, and secret policy over what an agent can reach.
 - [gwm-cli](https://github.com/kbrdn1/gwm-cli) - Rust CLI and TUI git worktree manager that bootstraps project setup, links issues, and shows which AI agent is working where.
 - [gwq](https://github.com/d-kuro/gwq) - Fuzzy-finder git worktree CLI with a status dashboard and tmux integration, built with running parallel AI coding agents as a primary use case.
@@ -552,7 +551,7 @@ What feeds the factory: issue trackers built for agents, PRD-to-task tools, and 
 - [Tessl SDD tile](https://github.com/tesslio/spec-driven-development-tile) - Open methodology tile that makes an agent interview you, write specs, wait for approval, then implement against them. `⚠️ unmaintained`
 - [Unsaid](https://github.com/pzzaworks/unsaid) - Runs one prompt with several coding agents, each in its own copy of the repo, and lists the decisions the prompt left open so they can go into the spec. `Backends: Claude Code, Codex, OpenCode, Gemini CLI, and others`
 - [Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) - Governed Codex skill harness that routes skills through requirement freeze, plan approval, execution, and verification evidence. `Backends: Codex`
-- [Vibestack](https://github.com/lalalune/vibestack) - Turns user stories into rules and a formal model, then loops a coding agent on simulation, proofs, types, tests, and browser checks until they pass, with remote boxes and worktrees for running many checks in parallel.
+- [Vibestack](https://github.com/SlopDotCash/vibestack) - Turns user stories into rules and a formal model, then loops a coding agent on simulation, proofs, types, tests, and browser checks until they pass, with remote boxes and worktrees for running many checks in parallel.
 
 ## Review and merge gates
 
