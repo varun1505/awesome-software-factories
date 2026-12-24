@@ -719,6 +719,7 @@ Products you pay for or cannot self-host. `💰` throughout.
 - [Kilo](https://kilo.ai) - Open-source, model-agnostic coding agent with a cloud service. Acquired by Anaconda in July 2026.
 - [Modal](https://modal.com/solutions/coding-agents) - Serverless gVisor sandboxes for agent workloads at 50,000+ concurrency. `💰`
 - [PC Place](https://pc.place) - Always-on Linux VMs for coding agents, each with its own kernel and a desktop you can watch, that keep their memory when paused and run code written for E2B's, Daytona's, Vercel Sandbox's or Modal's SDKs by changing environment variables. `Backends: Claude Code, Codex, OpenClaw, Hermes Agent` `💰`
+- [MartLLM](https://martllm.com/docs/mcp) - Model marketplace MCP endpoint with images, video, speech and music models, quoting a price before a call runs so an unattended loop can cap its own spend. `💰`
 
 ### Discontinued
 
