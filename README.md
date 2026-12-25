@@ -259,6 +259,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [AionUi](https://github.com/iOfficeAI/AionUi) - Free desktop app that runs 20+ CLI agents around the clock. `Backends: OpenClaw, Hermes, Claude Code, Codex, OpenCode, and more`
 - [Aizen](https://github.com/vivy-company/aizen) - macOS workspace for parallel development that gives each project or branch its own terminal, files, browser, agent session, and git state.
 - [Alethe](https://github.com/Kc1t/alethe-agents) - Local-first desktop workspace that runs several coding agents side by side, each in its own PTY pane with persistent history. `Backends: Claude Code, Codex, Copilot, and more`
+- [Alook](https://github.com/alookai/alook) - Apache-2.0 multiplayer team chat workspace where teammates share local coding-agent sessions in persistent channels and threads via `@alook/daemon`, with explicit `@mention` routing and remote mobile/web dispatch ([multi-agent setup guide](https://alook.ai/blog/claude-code-and-codex-same-team)). `Backends: Claude Code, Codex, OpenCode, Cursor CLI, Gemini CLI, Pi`
 - [Althar](https://github.com/AltharIDE/althar) - Desktop IDE where a coordinator assigns coding agents to tasks and another model reviews their work. `Backends: Claude Code, Codex, OpenCode, GitHub Copilot, Junie`
 - [amux (andyrewlee)](https://github.com/andyrewlee/amux) - Wrapper-free TUI for parallel agents with worktree support.
 - [amux (mixpeek)](https://github.com/mixpeek/amux) - Control plane for an "AI engineering team": shared board, atomic tasks, schedules, self-healing recovery, single Rust binary.
@@ -425,7 +426,6 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Xum](https://github.com/coder/xum) - Coder's desktop app for isolated parallel agentic work across local, worktree, and SSH workspaces. Formerly Mux. `Backends: Claude, GPT, Grok, Ollama, OpenRouter`
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator that runs each coding-agent task in its own branch and worktree, keeps the kanban board in a git-native ledger, and reviews changes by risk in a merge queue before merging. `Backends: Pi, Codex`
 - [Zeron](https://github.com/zeronsh/zeron) - Cross-device control plane that syncs sessions through an always-on daemon. Formerly comet. `Backends: Claude Code, Codex, Cursor, Devin, and others`
-
 ## Isolation: worktrees and sandboxes
 
 Give each agent its own branch, container, or VM so many can work at once safely.
