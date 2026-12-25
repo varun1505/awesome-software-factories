@@ -437,6 +437,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [Agent37](https://www.agent37.com) - Persistent cloud sandboxes and full Linux VMs where coding agents keep their files between runs, sleep when idle, and start from ready templates. `Backends: Claude Code, Codex, OpenCode` `💰`
 - [agentbox](https://github.com/madarco/agentbox) - Runs Claude Code, Codex or any agent in parallel, each in an isolated box (a container or VM on your Mac, your own server, or a cloud sandbox) that works with your skills, memories and subscription. `Backends: Claude Code, Codex, OpenCode, Grok Build`
 - [agentree](https://github.com/AryaLabsHQ/agentree) - Create and manage isolated git worktrees for coding agents. Single purpose. `⚠️ unmaintained`
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Open-source Python execution sandbox for coding and autonomous agents enforcing deterministic SQLite WAL spend limits, allowlist guardrails, and an instant kill switch.
 - [AIO Sandbox](https://github.com/agent-infra/sandbox) - All-in-one Docker sandbox with browser, shell, filesystem, MCP, and VS Code Server.
 - [ArcBox](https://github.com/arcboxlabs/arcbox) - Rust container and VM runtime for macOS whose sandbox tier boots a separate, kernel-isolated disposable microVM for each AI agent or untrusted job.
 - [Arrakis](https://github.com/abshkbh/arrakis) - Self-hosted sandbox for AI agent code execution and computer use, with a REST API, Python SDK, automatic port forwarding, and MicroVM isolation that supports backtracking. `⚠️ unmaintained`
