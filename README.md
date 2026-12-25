@@ -324,6 +324,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Friday](https://github.com/splashxmoon/friday-code) - Local-first desktop app that runs Claude Code, Codex, Cursor, and over a dozen other coding-agent CLIs as one team on your own computer, sharing a board and checking each other's work.
 - [Ghostex](https://github.com/maddada/Ghostex) - Native macOS workspace with low-RAM Ghostty terminals, embedded browser and editor, kanban, and mobile access.
 - [golutra](https://github.com/golutra/golutra) - Desktop app to run and monitor a fleet of agents in parallel with long-running workflows. Source-available under BSL. `Backends: Codex, Claude Code, OpenClaw`
+- [Goodboy](https://github.com/akhayam99/goodboy) - Desktop app for macOS and Linux where a lead agent splits the task and runs a team of coding agents side by side, each in its own git worktree. `Backends: Claude Code, Codex, Cursor, Gemini, Copilot, OpenCode, and more`
 - [Happy](https://github.com/slopus/happy) - Start a session locally and control it from your phone, end-to-end encrypted, with voice. `Backends: Claude Code, Codex`
 - [harness (majiayu000)](https://github.com/majiayu000/harness) - Rust control plane for fleets of parallel agents with policy, cross-agent review, and observability. `Backends: Claude Code, Codex`
 - [hcom](https://github.com/aannoo/hcom) - Lets Claude Code, Codex, and other CLI agents message, watch, and spawn each other across terminals, with a live dashboard.
