@@ -304,6 +304,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) - Live messaging so agents on the same repo see which files each other has claimed before editing. `Backends: Claude Code, Codex, Cursor, Gemini CLI, Grok Build`
 - [Conductor (Microsoft)](https://github.com/microsoft/conductor) - CLI for defining and running multi-agent workflows on the Copilot SDK and Anthropic Agent SDK. `Backends: Copilot, OpenAI, Claude`
 - [Constellagent](https://github.com/owengretzinger/constellagent) - macOS app giving each agent its own terminal, editor, and isolated git worktree in one window. `⚠️ unmaintained`
+- [Coppice](https://github.com/fertile-org/coppice) - Local desktop app that runs several coding agents side by side on one board, where you approve the plan and the diff. `Backends: Claude Code, Codex, Cursor, OpenCode, Kilo Code, and others`
 - [cospan](https://github.com/keli-wen/cospan) - Lets a host coding agent hand off work to peer CLIs as detached background sessions you can inspect, resume, or cancel. `Backends: Antigravity, Codex, Claude Code, DeepSeek Harness, Grok Build`
 - [Crystal](https://github.com/stravu/crystal) - Desktop app for parallel Codex and Claude Code sessions in worktrees. Renamed to Nimbalyst, now open source. `⚠️ unmaintained`
 - [DAEX](https://github.com/arul28/DAEX) - Real-time session sync across macOS, Windows, iOS, web, and terminal. Formerly ADE. `Backends: Claude Code, Codex, Cursor, Droid, OpenCode`
