@@ -491,6 +491,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [Sandstorm](https://github.com/deeplethe/sandstorm) - Runs thousands of AI agent sandboxes on inexpensive machines by pausing and checkpointing idle gVisor containers. Formerly forkd, which used Firecracker microVMs.
 - [Shuru](https://github.com/superhq-ai/shuru) - Local-first microVM sandbox for running AI agents on macOS and Linux, with checkpoints, network allowlists, and host-side secret injection so real keys never reach the VM.
 - [smolvm](https://github.com/smol-machines/smolvm) - Portable libkrun microVM with deny-by-default egress and brokered secrets.
+- [Superlite Cloud](https://github.com/iha2/superlite-cloud) - Self-hosted server that queues coding-agent tasks sent over REST or MCP, runs each in its own container, and pushes the result back as a git branch. `Backends: Claude Code, Codex, Gemini CLI, Cursor`
 - [Tracekit-box](https://github.com/Cygnux-Labs/Tracekit-box) - Runs each agent job in a networkless Firecracker microVM and routes every network call, secret, model call, and file change through host-side checkpoints that a separate signer records in a verifiable bundle.
 - [Treehouse](https://github.com/kunchenguid/treehouse) - Keeps a reusable pool of isolated git worktrees, or Jujutsu workspaces, so parallel agent sessions get a clean environment instantly without losing installed dependencies or build caches.
 - [Vercel Sandbox](https://github.com/vercel/sandbox) - Vercel's ephemeral compute primitive for untrusted or agent-generated code.
