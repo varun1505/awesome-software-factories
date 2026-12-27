@@ -461,6 +461,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [Fence](https://github.com/fencesandbox/fence) - Container-free sandbox that restricts network and filesystem for commands.
 - [Git Worktree Runner (gtr)](https://github.com/coderabbitai/git-worktree-runner) - Portable worktree CLI that automates per-branch setup with AI tool integration. `⚠️ unmaintained`
 - [Gondolin](https://github.com/earendil-works/gondolin) - Linux microVM sandbox with a TypeScript control plane that enforces host-side network, filesystem, and secret policy over what an agent can reach.
+- [GPYou](https://gpyou.ai/computers) - Run a coding agent’s browser and terminal in a separate Linux desktop and take over the session to check its work. `💰`
 - [gwm-cli](https://github.com/kbrdn1/gwm-cli) - Rust CLI and TUI git worktree manager that bootstraps project setup, links issues, and shows which AI agent is working where.
 - [gwq](https://github.com/d-kuro/gwq) - Fuzzy-finder git worktree CLI with a status dashboard and tmux integration, built with running parallel AI coding agents as a primary use case.
 - [Jasmine Sandbox](https://github.com/arjunkshah12345-hash/jasmine-sandbox) - Open-source Firecracker microVM sandboxes for AI agents that create, fork, and resume in milliseconds.
