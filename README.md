@@ -458,6 +458,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [coop](https://github.com/AndrewDryga/coop) - Runs agents in isolated workspaces with controlled access to repos and credentials, for interactive and unattended work.
 - [Corevelos](https://github.com/Corevelos/Corevelos) - Self-hosted control plane for hardware-isolated Linux microVM sandboxes, with a CLI, Python and TypeScript SDKs, and an MCP endpoint that gives Claude Code, Codex, or Cursor an isolated shell or desktop.
 - [CubePod](https://github.com/cubeplexai/cubepod) - MicroVM execution platform for AI agents with a persistent, writable root filesystem.
+- [Cubicle](https://cubicle.sh) - Hosted Linux VMs where each coding agent gets its own kernel, disk and desktop, and a running VM can be forked or paused with its memory kept. `💰`
 - [E2B](https://github.com/e2b-dev/e2b) - Open-source Firecracker microVM sandboxes that start in under 200ms. Framework-agnostic.
 - [Fence](https://github.com/fencesandbox/fence) - Container-free sandbox that restricts network and filesystem for commands.
 - [Git Worktree Runner (gtr)](https://github.com/coderabbitai/git-worktree-runner) - Portable worktree CLI that automates per-branch setup with AI tool integration. `⚠️ unmaintained`
