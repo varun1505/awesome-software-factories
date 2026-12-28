@@ -104,7 +104,8 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [Open Factory Spec](https://github.com/warpdotdev/open-factory-spec) - Open, declarative specification (YAML plus JSON Schemas) for defining a software factory's workers, runners, and automations, implemented by Warp Factories but runnable on other backends.
 - [opencastle](https://github.com/monkilabs/opencastle) - Multi-agent orchestration setup that spans seven agent tools. `Backends: Copilot, Cursor, Claude Code, OpenCode, Windsurf, Codex, Antigravity`
 - [openfabriq](https://github.com/openfabriq/openfabriq) - AI software factory as code: agents triage, implement, review, and fix your GitHub repository, defined in readable config files and run with Claude Code on your machine or your team's server. `Backends: Claude Code`
-- [OpenFactory](https://github.com/BeeverForge/openfactory-core) - Tickets in, reviewed pull requests out. Self-hosted, no vendor lock-in. `⚠️ unmaintained`
+- [OpenFactory (AgentlyLabs)](https://github.com/AgentlyLabs/OpenFactory) - Connects Claude Code, Codex, Grok Build, Antigravity, Gemini CLI, and OpenCode in one terminal: one agent builds in its own git worktree, another reviews, and nothing merges without you. `Backends: Claude Code, Codex, Grok Build, Antigravity CLI, Gemini CLI, OpenCode`
+- [OpenFactory (BeeverForge)](https://github.com/BeeverForge/openfactory-core) - Tickets in, reviewed pull requests out. Self-hosted, no vendor lock-in. `⚠️ unmaintained`
 - [OpenWiz](https://github.com/openwizdev/OpenWiz) - Open kernel for agent factories: approve a plan, and Claude Code or Codex agents build, review, and merge tickets tracked as GitHub issues, on your own machines. `Backends: Claude Code, Codex`
 - [Optio](https://github.com/jonwiggins/optio) - Self-hosted engineering platform. Tickets from GitHub, Linear, Jira, or Notion become merged PRs through a Kubernetes-style reconciliation control plane, plus one-shot jobs and long-lived agents. `Backends: Claude Code, Codex, Copilot, Gemini, OpenCode, Cursor`
 - [Orbi](https://github.com/orbi-build/orbi) - "The factory that builds and operates AI software factories." GitHub issues in, runnable systems out.
@@ -120,6 +121,7 @@ End-to-end systems: work comes in from a backlog, agents plan, build, test, and 
 - [shipmill](https://github.com/shipmill/shipmill) - Policy-driven pipeline that triages GitHub issues, fixes them, and carries the result through review, release, deploy, and rollback, with a single config file deciding how far automation may go. `Backends: Claude Code`
 - [SMILE Software Factory](https://github.com/DavidChen-006/smile-software-factory) - Scripted driver loop turns a task queue into reviewed pull requests, one worker per task in pooled worktrees and one reviewer per PR. `Backends: Claude Code`
 - [Software Factory (AgentRail)](https://github.com/agentrail-co/software-factory) - Runs coding agents in sandboxes and checks their changes in a fresh offline container before a reviewer approves the exact commit. `Backends: Claude Code, Codex, Gemini CLI, OpenCode, Pi, ACP`
+- [Software Factory V2 (ski043)](https://github.com/ski043/marshal-factory-v2) - Turns tickets into pull requests: a cron job moves each job through a pipeline, and Claude Code, Codex, Cursor, or Grok Build run it inside an untrusted sandbox with no database or GitHub write access, with an autonomy setting deciding whether a clean, confident PR merges itself or waits for review. `Backends: Claude Code, Codex, Cursor, Grok Build`
 - [software-factory (nicolasmelo1)](https://github.com/nicolasmelo1/software-factory) - Single Rust binary where every rule is written twice: once as prose, once as an enforced check with a mutation test proving it fires.
 - [software-factory (stratonext)](https://github.com/stratonext/software-factory) - Local CLI that runs YAML-defined pipelines of coding-agent and shell stages, each request in its own git worktree. `Backends: Claude Code`
 - [Sparkling Factory](https://github.com/sparklingneuronics/sparkling-factory) - A Claude Code plugin that turns approved mockups into tasks for parallel agents in Git worktrees, assigns independent reviewers and leaves the merge to the owner. `Backends: Claude Code`
@@ -233,7 +235,6 @@ The "Ralph Wiggum" pattern: feed an agent the same prompt in a loop, with tests 
 - [ralphctl](https://github.com/lukas-grigis/ralphctl) - Generator-evaluator Ralph harness across repos. `Backends: Claude Code, Codex, Copilot`
 - [ralphex](https://github.com/umputun/ralphex) - Fresh session per task, with validation, retries, multi-phase review, and automatic commits. `Backends: Claude Code, Codex`
 - [smart-ralph](https://github.com/tzachbon/smart-ralph) - Claude Code plugin combining the Ralph loop with a structured spec workflow and context compaction. `Backends: Claude Code`
-- [wreckit](https://github.com/mikehostetler/wreckit) - Ralph-style loop that works a text file of ideas through research, plan, implement, and PR, with all state kept as trackable files in `.wreckit/`. `⚠️ unmaintained`
 
 ## Parallel session managers and agent kanbans
 
@@ -432,6 +433,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [Xum](https://github.com/coder/xum) - Coder's desktop app for isolated parallel agentic work across local, worktree, and SSH workspaces. Formerly Mux. `Backends: Claude, GPT, Grok, Ollama, OpenRouter`
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator that runs each coding-agent task in its own branch and worktree, keeps the kanban board in a git-native ledger, and reviews changes by risk in a merge queue before merging. `Backends: Pi, Codex`
 - [Zeron](https://github.com/zeronsh/zeron) - Cross-device control plane that syncs sessions through an always-on daemon. Formerly comet. `Backends: Claude Code, Codex, Cursor, Devin, and others`
+
 ## Isolation: worktrees and sandboxes
 
 Give each agent its own branch, container, or VM so many can work at once safely.
@@ -789,6 +791,7 @@ First-hand accounts from teams that built and ran a factory.
 - [Owning the software factory](https://madewithlove.com/blog/owning-the-software-factory/) - Peter Eysermans, madewithlove, October 2026. A GitHub issue runs implement, review, and fix agent sessions in sequence to produce a pull request; two earlier attempts flooded the team with unwanted PRs, and it only worked once the team owned the pipeline and encoded its own engineering standards into it.
 - [Dark factory: no humans should write code, and what it taught me](https://world.hey.com/johnnybutler/dark-factory-no-humans-should-write-code-and-what-it-taught-me-3f1a06f0) - Johnny Butler, February 2026. Built a personal site as a fully spec-driven dark factory with written rules, acceptance scenarios, and CI gates, then argues a legacy Rails monolith can adopt the pattern via bounded "micro-factories" rather than a full rewrite.
 - [How to keep the quality high when AI agents write your code](https://saywerk.io/blog/quality-with-coding-agents/) - Saywerk, December 2026. Five problems that green tests missed while coding agents built Saywerk, and what found each one: a look at the live app, mutation testing, an agent playing a user, a fresh review agent, and a person.
+- [Two weeks, 391 pull requests, and the bot factory I shut down](https://dev.to/maximeshr/two-weeks-391-pull-requests-and-the-bot-factory-i-shut-down-3fg) - Maxime Sahroui, December 2026. Ran seven agents on his own project for eight days, merging up to 59 pull requests on the busiest day, until CI costs, token burn, and an unenforced rule made him shut the workflow down and rebuild around worktrees, draft-only PRs, and his own merges.
 
 ## Essays
 
@@ -833,6 +836,7 @@ First-hand accounts from teams that built and ran a factory.
 - [Personal software factories are a waste of time](https://www.peterp.me/articles/personal-software-factories-are-a-waste-of-time/) - Peter Piekarczyk, October 2026. Argues engineers should stop building elaborate personal systems to direct agents and just direct an agent to build the thing, reserving a real factory for work a team ships.
 - [Building a software factory is a great way to procrastinate](https://flaviocopes.com/software-factory-trap/) - Flavio Copes, December 2026. Argues an elaborate agent workflow can be a way to avoid the riskier work of shipping a product, and warns against copying someone else's full setup instead of adding rules only once repetition shows a real need.
 - [What is a software factory?](https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory) - Gergely Orosz, The Pragmatic Engineer, December 2026. Traces the term to 1970s attempts at Hitachi and SDC and argues most of today's "software factories" are better developer tooling, not fully autonomous systems.
+- [The software engineering factory](https://fragileequilibrium.substack.com/p/the-software-engineering-factory) - Brandon Carl, Fragile Equilibrium, April 2026. Argues dark factories are a direction of travel rather than a finished system: firms running partial versions still lack continuous adversarial validation, machine-readable context, and real orchestration, and autonomy will arrive in stages.
 
 ### Gas Town and Beads
 
@@ -866,6 +870,7 @@ First-hand accounts from teams that built and ran a factory.
 - [Engineering a Context-Driven Software Factory](https://tessl.io/blog/engineering-a-context-driven-software-factory) - Patrick Debois, Tessl, October 2026. Argues agents need explicit boundaries, evidence-checked work, and guards against bad context compounding before they can safely handle judgment calls a fixed workflow can't cover.
 - [Don't fear the Dark Factory](https://mattwynne.net/dont-fear-the-dark-factory) - Matt Wynne, Mechanical Orchard, May 2026. First-hand account of running a validation-harness loop unattended, arguing the pattern suits repetitive work with clear pass/fail checks rather than feature building.
 - [The Software Dark Factory: modernizing legacy systems with no humans in the loop](https://www.mechanical-orchard.com/insights/the-software-dark-factory-modernizing-legacy-systems-with-no-humans-in-the-loop) - Roberto Ostinelli, Mechanical Orchard, July 2026. Describes a pipeline where a "seed" drawn from a legacy system's behavior and a verification "harness" let agents compare old and new outputs on the same inputs, with checkpointing and fault recovery.
+- [Coding Agents Are a Software Factory Problem](https://www.dewanahmed.com/coding-agents-software-factory/) - Dewan Ahmed, Field Notes from an Agent Builder, November 2026. Argues a slow or failing agent session is usually caused by its environment, not the model, and recommends preflight checks, a runnable AGENTS.md, small tools that return compact facts, credential isolation, enforced budgets, and review as the real gate.
 
 ### Working with parallel agents
 
