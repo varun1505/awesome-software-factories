@@ -506,6 +506,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [Treehouse](https://github.com/kunchenguid/treehouse) - Keeps a reusable pool of isolated git worktrees, or Jujutsu workspaces, so parallel agent sessions get a clean environment instantly without losing installed dependencies or build caches.
 - [Vercel Sandbox](https://github.com/vercel/sandbox) - Vercel's ephemeral compute primitive for untrusted or agent-generated code.
 - [VibeTree](https://github.com/sahithvibudhi/vibe-tree) - Runs every coding agent in its own git worktree and branch, as desktop app, web UI, or CLI. `Backends: Claude Code, Codex, Gemini, Aider`
+- [virtax](https://github.com/boxd-sh/virtax) - Source-available platform that runs agent sandboxes as KVM microVMs across your own servers, with snapshots of running machines, forks and per-machine egress rules. 💰
 - [Warren](https://github.com/jayminwest/warren) - Runs Pi and Claude Code sessions as isolated, observable workloads on local, Docker, or Kubernetes runtimes, with spend limits, live intervention, and automatic git delivery. `Backends: Pi, Claude Code`
 - [workmux](https://github.com/raine/workmux) - Pairs git worktrees with tmux, kitty, WezTerm, or Zellij windows for parallel agent work.
 - [Worktrunk](https://github.com/max-sixty/worktrunk) - Makes worktrees as easy as branches, built for running agents in parallel. `Backends: anything you can launch from a shell`
