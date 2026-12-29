@@ -451,6 +451,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [Background Agents (Daytona)](https://github.com/jamesmurdza/background-agents) - Building-block packages for running coding agents in isolated Daytona sandboxes: terminal, git, jobs, credentials, skills.
 - [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted gVisor sandboxes for AI agents on Linux with filesystem snapshot, fork, reset, whole-GPU support, and an MCP server. `Backends: Claude Code, Codex, any MCP agent`
 - [BoxLite](https://github.com/boxlite-ai/boxlite) - MicroVM light enough to embed on a laptop and elastic enough for a cloud of agents.
+- [Branchkit](https://github.com/jvandenaardweg/branchkit) - Free, open source database branching for your local Postgres that clones your dev database per git branch or worktree, data included, so you and your AI agents can change, diff and merge data back without breaking each other's work. `Backends: Claude Code, Codex, OpenCode, Grok Build, Antigravity, Copilot`
 - [brig](https://github.com/brig-sh/brig) - Go CLI and session daemon that run a coding agent inside a microVM sandbox, mounting only the target project directory.
 - [bunshin](https://github.com/JustVugg/bunshin) - Gives AI agents their own Linux desktops on a custom KVM microVM engine, cloning a running desktop in milliseconds, with MCP tools and a local console.
 - [Celesto](https://github.com/CelestoAI/celesto) - Persistent secure computer for long-running agents on Firecracker and QEMU. Formerly SmolVM (Celesto), unrelated to smolvm above.
