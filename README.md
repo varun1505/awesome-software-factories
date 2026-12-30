@@ -734,6 +734,7 @@ Products you pay for or cannot self-host. `💰` throughout.
 - [Lizard Sandboxes](https://lizard.build) - Runs coding agents in cloud Firecracker microVMs, each with its own kernel, started from a CLI, SDKs or an MCP server and forked at the file level to try several approaches at once. `Backends: Claude Code, Codex, OpenCode` `💰`
 - [Modal](https://modal.com/solutions/coding-agents) - Serverless gVisor sandboxes for agent workloads at 50,000+ concurrency. `💰`
 - [PC Place](https://pc.place) - Always-on Linux VMs for coding agents, each with its own kernel and a desktop you can watch, that keep their memory when paused and run code written for E2B's, Daytona's, Vercel Sandbox's or Modal's SDKs by changing environment variables. `Backends: Claude Code, Codex, OpenClaw, Hermes Agent` `💰`
+- [TestMu Embody](https://www.testmuai.com/embody/) - Macs, Linux VMs, iOS Simulators, Android emulators and real phones that coding agents lease over MCP to build, run and check apps, plus GitHub Actions runners. `💰`
 - [Zipline](https://zipline.fast) - GitHub Actions runners with a command-line tool that lets coding agents find failed runs, search their logs, rerun the failed jobs, and wait for the result. `💰`
 
 ### Discontinued
