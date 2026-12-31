@@ -694,6 +694,7 @@ Products you pay for or cannot self-host. `💰` throughout.
 - [Blitzy](https://blitzy.com) - Enterprise factory that orchestrates thousands of agents over multi-hour runs to generate most of an implementation from a repo and spec. `💰`
 - [CodeAgentSwarm](https://codeagentswarm.com) - macOS and Windows workspace running six agent CLIs side by side with an MCP-updated kanban board. Closed source. `💰`
 - [defract](https://defract.dev) - macOS harness for Claude Code that drives story, design, architecture, implementation, and review with visual review gates. Free, closed source.
+- [Essert ZHC](https://essert.io/ai-software-factory/) - Governance-first AI software factory delivered as a service: a person approves the specification and the release, agents build and test the code. `💰`
 - [Factory.ai](https://factory.ai) - Specialized "droids" (code, review, docs, test, knowledge) coordinated by a dispatcher across the SDLC. The company that put "software factory" on the map. `💰`
 - [GitLab Duo Agent Platform](https://about.gitlab.com/blog/introduction-to-gitlab-duo-agent-platform/) - Agents with access to an org's full GitLab context (issues, MRs, pipelines, security findings) that can open MRs under guardrails. GA January 2026. `💰`
 - [Hoplite](https://hoplite.sh) - Moves your local agent setup (sessions, MCP servers, CLIs) to the cloud for parallel runs. `💰`
