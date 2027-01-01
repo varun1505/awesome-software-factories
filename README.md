@@ -580,6 +580,7 @@ What checks agent output before it ships.
 - [agent-qa](https://vostride.com) - Tests web, Android and iOS apps for coding agents through CLI/MCP, with persistent memidex memory, validated self-improvement and reviewable run evidence.
 - [AgentCheck](https://github.com/devlyai/AgentCheck) - Five-reviewer (logic, security, style, guidelines, product) review subagent for Claude Code. `⚠️ unmaintained`
 - [aislop](https://github.com/scanaislop/aislop) - Deterministic scanner, no LLM at runtime, that catches dead code, unsafe casts, swallowed errors, and other issues AI coding agents leave behind, as a CLI, CI check, or GitHub Action gate.
+- [Boat factory](https://github.com/zozo123/boat-factory) - CLI that runs a coding agent in a disposable VM, tests the resulting patch in two fresh credential-free VMs, and holds it for a human to approve. `Backends: Claude Code, Codex`
 - [Bottleneck](https://github.com/areibman/bottleneck) - Native desktop app for reviewing pull requests from many parallel background coding agents at once, with faster diff navigation than the GitHub web UI. `⚠️ unmaintained`
 - [brakes](https://github.com/gemba-app/brakes) - Installs CI, security, and review gates for agent-built software from a single binary.
 - [Byheart](https://github.com/pzzaworks/byheart) - Checks the imports a coding agent wrote without looking them up against the installed packages, as a report or a stop hook that sends the agent back. `Backends: Claude Code, Codex, OpenCode, Gemini CLI, and others`
