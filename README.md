@@ -460,6 +460,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [brig](https://github.com/brig-sh/brig) - Go CLI and session daemon that run a coding agent inside a microVM sandbox, mounting only the target project directory.
 - [bunshin](https://github.com/JustVugg/bunshin) - Gives AI agents their own Linux desktops on a custom KVM microVM engine, cloning a running desktop in milliseconds, with MCP tools and a local console.
 - [Celesto](https://github.com/CelestoAI/celesto) - Persistent secure computer for long-running agents on Firecracker and QEMU. Formerly SmolVM (Celesto), unrelated to smolvm above.
+- [ChronoVM](https://chronovm.com) - Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandboxes for parallel agent swarms: ~12.5 ms public TTI, 11.45 ms live memory+disk CoW forks, 50 ms 3-way Merkle workspace merges, elastic 1–32 vCPU scaling, and $0/hr idle freeze, with open Python/TypeScript SDKs and hosted MCP. `Backends: Claude Code, Codex, OpenCode, any MCP agent` `💰`
 - [claudebox](https://github.com/numtide/claudebox) - "Responsible Claude Code YOLO": a sandboxed environment for running Claude Code with permissions off.
 - [clawk](https://github.com/clawkwork/clawk) - Gives each coding agent a disposable Linux microVM instead of your laptop, with restricted networking. `Backends: Claude Code, Codex, Pi, OpenCode`
 - [Cleanroom](https://github.com/buildkite/cleanroom) - Buildkite's policy-controlled Firecracker microVM with deny-default egress and brokered secrets.
