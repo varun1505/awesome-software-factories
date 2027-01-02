@@ -372,6 +372,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [ness](https://github.com/ness-dev/ness) - IDE for coding with agents where each git worktree is a tab, with status icons for working, waiting, and blocked.
 - [Nimbalyst](https://github.com/nimbalyst/nimbalyst) - Visual workspace for running agents in parallel with visual diff editing. The successor to Crystal, now open source under MIT. `Backends: Claude Code, Codex, OpenCode`
 - [NTM](https://github.com/Dicklesworthstone/ntm) - Named Tmux Manager: spawns and tiles Claude, Codex, and Gemini agents across tmux panes with a command palette.
+- [Nuttle](https://github.com/shiyue1250/nuttle) - Desktop app for macOS and Windows that runs coding-agent sessions side by side, grouped by project, gives them your saved group chats and notes as context, and lets you follow and answer them from your phone. `Backends: Claude Code, Codex, OpenCode, Antigravity`
 - [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first multi-agent orchestration layer for Claude Code with staged pipelines. `Backends: Claude Code`
 - [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) - The same author's workflow layer for Codex CLI: hooks, agent teams, and status dashboards. `Backends: Codex`
 - [omg.dev](https://github.com/BennyKok/omg.dev) - Parallel-agent harness with a mobile client.
