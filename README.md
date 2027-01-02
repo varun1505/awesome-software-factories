@@ -570,6 +570,7 @@ What feeds the factory: issue trackers built for agents, PRD-to-task tools, and 
 - [Unsaid](https://github.com/pzzaworks/unsaid) - Runs one prompt with several coding agents, each in its own copy of the repo, and lists the decisions the prompt left open so they can go into the spec. `Backends: Claude Code, Codex, OpenCode, Gemini CLI, and others`
 - [Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) - Governed Codex skill harness that routes skills through requirement freeze, plan approval, execution, and verification evidence. `Backends: Codex`
 - [Vibestack](https://github.com/SlopDotCash/vibestack) - Turns user stories into rules and a formal model, then loops a coding agent on simulation, proofs, types, tests, and browser checks until they pass, with remote boxes and worktrees for running many checks in parallel.
+- [prdmanager](https://github.com/centurionhq/prdmanager) - Self-hosted backlog traced to its business case; agents claim work orders over MCP and close them with a commit.
 
 ## Review and merge gates
 
