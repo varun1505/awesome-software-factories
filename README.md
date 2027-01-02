@@ -452,6 +452,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [agentbox](https://github.com/madarco/agentbox) - Runs Claude Code, Codex or any agent in parallel, each in an isolated box (a container or VM on your Mac, your own server, or a cloud sandbox) that works with your skills, memories and subscription. `Backends: Claude Code, Codex, OpenCode, Grok Build`
 - [agentree](https://github.com/AryaLabsHQ/agentree) - Create and manage isolated git worktrees for coding agents. Single purpose. `⚠️ unmaintained`
 - [AIO Sandbox](https://github.com/agent-infra/sandbox) - All-in-one Docker sandbox with browser, shell, filesystem, MCP, and VS Code Server.
+- [Anona Compute](https://compute.anonalabs.com/docs) - Hosted microVM sandboxes where coding agents run code, pause with memory, and fork to try several approaches at once. `Backends: Claude Code, Codex, Cursor` `💰`
 - [ArcBox](https://github.com/arcboxlabs/arcbox) - Rust container and VM runtime for macOS whose sandbox tier boots a separate, kernel-isolated disposable microVM for each AI agent or untrusted job.
 - [Arrakis](https://github.com/abshkbh/arrakis) - Self-hosted sandbox for AI agent code execution and computer use, with a REST API, Python SDK, automatic port forwarding, and MicroVM isolation that supports backtracking. `⚠️ unmaintained`
 - [Background Agents (Daytona)](https://github.com/jamesmurdza/background-agents) - Building-block packages for running coding agents in isolated Daytona sandboxes: terminal, git, jobs, credentials, skills.
