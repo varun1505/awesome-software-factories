@@ -482,6 +482,7 @@ Give each agent its own branch, container, or VM so many can work at once safely
 - [Jasmine Sandbox](https://github.com/arjunkshah12345-hash/jasmine-sandbox) - Open-source Firecracker microVM sandboxes for AI agents that create, fork, and resume in milliseconds.
 - [Katakate (k7)](https://github.com/Katakate/k7) - Self-hosted VM sandbox infrastructure with CLI, API, and Python SDK.
 - [kelos](https://github.com/kelos-dev/kelos) - Kubernetes-native framework that turns coding-agent tasks and interactive sessions into Pods, Jobs, and StatefulSets, spawned from GitHub, Jira, or cron events. `Backends: Claude Code, Codex, Gemini, OpenCode, Cursor`
+- [KookaBox](https://kookabox.dev) - Hosted Linux boxes where each coding agent runs apart from your computer, in gVisor or in a microVM with its own kernel and Docker, and can be paused, copied or saved as a snapshot. `Backends: Codex, OpenCode, Pi, Grok` `💰`
 - [kora](https://github.com/runkora/kora) - Open-source control plane that runs agent harnesses such as Claude Code, Codex, and OpenCode on your own Kubernetes cluster, adding per-agent identity, policy checks, scoped credentials, sandboxes, and budgets. `Backends: Claude Code, Codex, OpenCode`
 - [Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Official Kubernetes SIG custom resource for declarative isolated agent runtimes, backed by gVisor or Kata.
 - [Landrun](https://github.com/Zouuup/landrun) - Runs any Linux process in an unprivileged Landlock sandbox, kernel-native.
