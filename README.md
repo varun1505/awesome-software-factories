@@ -362,6 +362,7 @@ Run many agent sessions at once, each in its own worktree, and review their outp
 - [KanDev](https://github.com/kdlbs/kandev) - Self-hostable kanban dev environment that orchestrates agents, reviews changes, and opens PRs. `Backends: any ACP agent`
 - [Kangentic](https://github.com/Kangentic/kangentic) - Desktop kanban where dragging a card starts and tracks an agent. `Backends: Claude Code, Codex, Gemini CLI, Antigravity, OpenCode, Droid, Cursor, Copilot, Aider, Ollama`
 - [KanVibe](https://github.com/rookedsysc/kanvibe) - Keyboard-first desktop kanban with embedded terminals, worktrees, and hook-driven task tracking.
+- [Lair](https://github.com/elitekid/lair) - Desktop app that runs coding agents side by side and lets one chat hand tasks to others, including chats that use a different agent, and collect their reports. `Backends: Claude Code, Codex, Grok, Antigravity`
 - [lpm](https://github.com/gug007/lpm) - Desktop app that runs coding agents in a built-in terminal next to a project's dev servers, each agent in its own git worktree or project copy, with a sidebar showing which one needs input. `Backends: Claude Code, Codex, Gemini CLI, Cursor CLI, OpenCode`
 - [Maestro](https://github.com/RunMaestro/Maestro) - Desktop conductor for running and monitoring many agent sessions.
 - [Mainplane](https://github.com/mainplane-ai/mainplane) - Open source agent harness and multi-machine workspace: orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.
